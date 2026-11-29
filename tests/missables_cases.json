@@ -1,0 +1,6 @@
+{"_about": "Gifts the Before you leave card must leave off (scenes, story gifts, conditional ones) or must show (optional gifts you can walk past). Read by tests/missables.js.",
+ "notOnCard": [["littleroot-town", "Pokédex"], ["littleroot-town", "Running Shoes"], ["littleroot-town", "Poké Ball ×5"], ["littleroot-town", "Potion (in your PC)"],
+  ["route-101", "Starter Pokémon (Treecko, Torchic or Mudkip)"], ["rustboro-city", "Letter"], ["rustboro-city", "PokéNav"], ["granite-cave", "TM47"],
+  ["lavaridge-town", "Go-Goggles"], ["route-110", "Itemfinder"], ["route-119", "HM02"], ["route-120", "Devon Scope"], ["mt-pyre", "Magma Emblem"],
+  ["mossdeep-city", "HM08"], ["mossdeep-city", "King's Rock"], ["slateport-city", "Red Scarf"]],
+ "onCard": [["granite-cave", "HM05"], ["rustboro-city", "HM01"], ["mauville-city", "HM06"], ["route-104", "Wailmer Pail"], ["dewford-town", "Old Rod"], ["mt-chimney", "Meteorite"]]}
