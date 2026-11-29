@@ -1174,6 +1174,30 @@ league = next(c for c in cells if c[2] == 'ever-grande-city')
 cells.append([league[0], league[1], 'pokemon-league', 'dungeon'])
 region_maps = {'Hoenn': cells}
 
+# ---------- gifts you can't walk past ----------
+# A gift handed over in a scene the game runs by itself (a coord event you step on, a map script: scripts/scenes.py),
+# or one the story can't go on without, is marked 'forced' so the Before you leave card doesn't call it easy to miss.
+import scenes
+SCENES = scenes.scene_labels(SRC)
+STORY_GIFTS = {
+    ('route-101', 'Starter Pokémon (Treecko, Torchic or Mudkip)'): 'Professor Birch hands it to you',
+    ('littleroot-town', 'Pokédex'): 'Professor Birch gives it as part of the story',
+    ('littleroot-town', 'Running Shoes'): 'Mom stops you as you leave',
+    ('rustboro-city', 'PokéNav'): 'Mr. Stone gives it when you return the Devon Goods',
+    ('granite-cave', 'TM47'): 'Steven gives it when you hand over the letter',
+    ('route-120', 'Devon Scope'): 'Steven gives it so you can get past the Kecleon',
+}
+_story_hit = set()
+for lid, loc in locs.items():
+    for g in loc.get('gifts', []):
+        pos = gift_pos.get((lid, g['id']))
+        if (lid, g['name']) in STORY_GIFTS:
+            g['forced'] = 'story'; _story_hit.add((lid, g['name']))
+        elif pos and pos[1] in SCENES.get(pos[0], ()):
+            g['forced'] = 'scene'
+assert _story_hit == set(STORY_GIFTS), f'STORY_GIFTS names no gift: {set(STORY_GIFTS) - _story_hit}'
+print('forced gifts:', sum(1 for l in locs.values() for g in l.get('gifts', []) if g.get('forced')))
+
 # ---------- write ----------
 os.makedirs(os.path.join(OUT, 'locations'), exist_ok=True)
 for f in glob.glob(os.path.join(OUT, 'locations', '*.json')): os.remove(f)

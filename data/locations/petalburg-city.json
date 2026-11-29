@@ -150,7 +150,8 @@
    "later": true,
    "need": "After you beat Norman (Wally's father thanks you for Wally)",
    "after": "lavaridge-town",
-   "stage": 29.5
+   "stage": 29.5,
+   "forced": "scene"
   }
  ],
  "trainers": [

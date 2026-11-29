@@ -259,6 +259,7 @@
    "name": "TM47",
    "from": "Steven",
    "where": "Steven's Room",
+   "forced": "story",
    "map": true,
    "mo": [
     3,

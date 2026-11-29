@@ -84,13 +84,15 @@
    "id": "item-professor-birch-s-lab-pok-ball-5",
    "name": "Poké Ball ×5",
    "from": "Your rival",
-   "where": "Professor Birch's Lab"
+   "where": "Professor Birch's Lab",
+   "forced": "scene"
   },
   {
    "id": "item-professor-birch-s-lab-pok-dex",
    "name": "Pokédex",
    "from": "Professor Birch (after your first rival battle)",
-   "where": "Professor Birch's Lab"
+   "where": "Professor Birch's Lab",
+   "forced": "story"
   },
   {
    "id": "item-your-house-2f-potion-in-your-pc",
@@ -102,7 +104,8 @@
    "id": "item-outside-running-shoes",
    "name": "Running Shoes",
    "from": "Mom (as you leave with the Pokédex)",
-   "where": "Outside"
+   "where": "Outside",
+   "forced": "story"
   },
   {
    "id": "item-your-house-1f-amulet-coin",
