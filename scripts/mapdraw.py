@@ -406,7 +406,8 @@ def write(world, item_pos, locs, out, place_maps, trainer_pos, gift_pos=None, sp
         w, h, cells = g
         order = {(x, y): o for (n, x, y), o in getattr(world, 'order', {}).items() if n == name}
         ent = min(order, key=order.get) if order else None
-        pz = puzzles.solve(world, name, [{'x': i['x'], 'y': i['y'], 'name': i['name']} for i in items], ent)
+        pz = puzzles.solve(world, name, [{'x': i['x'], 'y': i['y'], 'name': i['name']} for i in items], ent,
+                         [{'x': t['x'], 'y': t['y'], 'name': t['name']} for t in trainers])
         ground = zones(world, cells, w, h, zk, dive_ok(world, name))
         # a map with nothing to find or fight is left out (Pokémon Centers, Marts, plain houses), except the outdoors
         # (and a map with a Dive spot, a bike slope or rails on it)

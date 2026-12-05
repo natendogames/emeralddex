@@ -414,18 +414,20 @@ function spotPuzzleList(m, locId, target) {
 // the route as a line with an arrowhead on each leg; numbered dots where a slide stops
 function spotPuzzleRoute(p, T) {
   const c = q => [q[0] * T + 4, q[1] * T + 4];
-  const pts = p.path.map(c);
+  const pts = p.path.map(c), slide = !!p.stops, stops = slide ? [0, ...p.marks] : pts.map((_, i) => i).filter(i => i === 0 || i === pts.length - 1);
   let r = `<polyline points="${pts.map(q => q.join(',')).join(' ')}" fill="none" stroke="var(--map-puzzle)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/>`;
-  const stops = p.kind === 'ice' || p.kind === 'spin';
-  pts.forEach((q, i) => {
+  const arrow = (a, q) => {
+    const dx = Math.sign(q[0] - a[0]), dy = Math.sign(q[1] - a[1]);
+    return `<path d="M${q[0]} ${q[1]}l${-dy * 2.6 - dx * 3.6} ${dx * 2.6 - dy * 3.6}M${q[0]} ${q[1]}l${dy * 2.6 - dx * 3.6} ${-dx * 2.6 - dy * 3.6}" stroke="var(--map-puzzle)" stroke-width="2" stroke-linecap="round" fill="none"/>`;
+  };
+  // arrowheads along the way (every few tiles on a long walk)
+  for (let i = 1; i < pts.length; i++) if (i % (slide ? 3 : 4) === 0 && !stops.includes(i)) r += arrow(pts[i - 1], pts[i]);
+  stops.forEach((i, n) => {
+    const q = pts[i];
     if (i === 0) { r += `<circle cx="${q[0]}" cy="${q[1]}" r="4.2" fill="var(--map-puzzle)" stroke="#fff" stroke-width="1"/><text x="${q[0]}" y="${q[1] + 2.4}" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fff">S</text>`; return; }
-    const a = pts[i - 1], dx = Math.sign(q[0] - a[0]), dy = Math.sign(q[1] - a[1]);
-    // arrowhead partway along each leg (every few tiles on a long walk)
-    if (stops || i % 4 === 0 || i === pts.length - 1) {
-      const mx = stops ? (a[0] + q[0]) / 2 : q[0], my = stops ? (a[1] + q[1]) / 2 : q[1];
-      r += `<path d="M${mx} ${my}l${-dy * 2.6 - dx * 3.6} ${dx * 2.6 - dy * 3.6}M${mx} ${my}l${dy * 2.6 - dx * 3.6} ${-dx * 2.6 - dy * 3.6}" stroke="var(--map-puzzle)" stroke-width="2" stroke-linecap="round" fill="none"/>`;
-    }
-    if (stops || i === pts.length - 1) r += `<circle cx="${q[0]}" cy="${q[1]}" r="3.8" fill="var(--map-puzzle)" stroke="#fff" stroke-width=".8"/><text x="${q[0]}" y="${q[1] + 2.3}" text-anchor="middle" font-size="6" font-weight="700" fill="#fff">${i === pts.length - 1 ? '★' : i}</text>`;
+    if (i > 0) r += arrow(pts[i - 1], q);
+    const last = i === pts.length - 1;
+    r += `<circle cx="${q[0]}" cy="${q[1]}" r="3.8" fill="var(--map-puzzle)" stroke="#fff" stroke-width=".8"/><text x="${q[0]}" y="${q[1] + 2.3}" text-anchor="middle" font-size="6" font-weight="700" fill="#fff">${last ? '★' : n}</text>`;
   });
   return r;
 }
@@ -435,7 +437,7 @@ function spotPuzzleCard(m, p) {
     ice: 'Ice keeps you sliding the way you stepped until something stops you. Press one direction and let go: you stop at each numbered dot.',
     spin: 'The arrows push you along until a stop square or a wall. Step on one and let it carry you: you stop at each numbered dot.',
     thin: 'Each thin ice square cracks when you step on it and breaks the second time: walk every square of a patch exactly once, never back over one. The stairs only appear once enough ice has been walked (the next patch up opens after each full patch).',
-    cracked: 'Each cracked floor square breaks after you step on it: never walk back over one, and keep off the holes already in the floor.'
+    cracked: 'Each cracked floor square breaks after you step on it, and only the Mach Bike at top speed (hold B) gets you across without dropping through. Never ride back over a square, and keep off the holes already in the floor.'
   }[p.kind] || '';
   return `<div class="card spotpuzzle"><div class="spothead"><b>${esc(spotPzTitle(m, p))}</b></div><p class="note">${esc(how)}</p>
     <ol class="pzsteps">${p.steps.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>`;

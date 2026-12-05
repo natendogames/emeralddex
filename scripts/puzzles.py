@@ -11,10 +11,11 @@ code, not typed in:
   thin     Sootopolis Gym thin ice: a step on it cracks it, a second step breaks it and drops you a floor. The stairs
            only appear once enough thin ice has been walked on (VAR_ICE_STEP_COUNT, see the map's scripts.inc): every
            thin tile of a section exactly once.
-  cracked  MB_CRACKED_FLOOR (Sky Pillar, Mirage Tower): breaks after you step on it; walk each tile once and keep off
-           the holes already there.
+  cracked  MB_CRACKED_FLOOR (Sky Pillar, Mirage Tower, Granite Cave B1F): breaks after you step on it; ride the Mach Bike at
+           top speed (CrackedFloorPerStepCallback drops you on any slower step), each tile once, and keep off the holes.
 
-A route is a list of [x, y] points (where you stop, or each tile for walking puzzles) plus short text steps.
+A route is a list of [x, y] tiles walked (for slides, also `stops`: which of them you stop on, and `dirs`: the way you
+press at each stop) plus short text steps.
 """
 import collections, sys
 
@@ -30,7 +31,11 @@ class Floor:
         self.coll = lambda x, y: self.cells[y * self.w + x][0]
         self.world = world
         m = world.maps[name]
-        self.warps = {(e['x'], e['y']) for e in m.get('warp_events') or [] if isinstance(e.get('x'), int)}
+        allw = {(e['x'], e['y']) for e in m.get('warp_events') or [] if isinstance(e.get('x'), int) and self.inside(e['x'], e['y'])}
+        # an arrow warp (a doorway) only fires when you press the way it points, so walking along it is fine; a ladder,
+        # cave mouth or other warp fires as soon as you stand on it
+        self.allwarps = allw
+        self.warps = {w for w in allw if 'ARROW_WARP' not in self.beh(*w)}
         self.block = set()
         for ev in m.get('object_events') or []:
             if not isinstance(ev.get('x'), int): continue
@@ -107,11 +112,21 @@ def route(prev, end):
     return seq[::-1]
 
 def runs(seq):
-    """Text steps from a list of (from, direction, tiles crossed)."""
-    out = []
+    """Text steps from a list of (from, direction, tiles crossed): plain steps in one direction are merged, slides are
+    one step each (press one way and you carry on)."""
+    out, walk = [], None
+    def flush():
+        nonlocal walk
+        if walk: out.append(f"Walk {WORD[walk[0]]} {walk[1]} tile{'s' if walk[1] != 1 else ''}"); walk = None
     for p, d, tiles in seq:
         n = len(tiles)
-        out.append(f"{WORD[d].capitalize()} {n} tile{'s' if n != 1 else ''}" + (' (you slide)' if n > 1 else ''))
+        if n == 1:
+            if walk and walk[0] == d: walk[1] += 1
+            else: flush(); walk = [d, 1]
+        else:
+            flush()
+            out.append(f"Press {WORD[d]}: you slide {n} tiles")
+    flush()
     return out
 
 def walk_runs(path):
@@ -135,7 +150,8 @@ def walk_bfs(f, start, avoid=(), no_cracked=False):
             n = (p[0] + d[0], p[1] + d[1])
             if n in prev or not f.open(*n) or n in avoid: continue
             if f.kind(*n) in ('thin', 'crackedice', 'ice', 'spin') or (no_cracked and f.kind(*n) == 'cracked'): continue
-            prev[n] = p; q.append(n)
+            prev[n] = p
+            if n not in f.warps: q.append(n)  # a ladder or door takes you off the map: it can end a route, not cross one
     return prev
 
 def trace(prev, end):
@@ -187,7 +203,14 @@ def thin_sections(f):
         out.append(comp)
     return out
 
-def solve(world, name, items, order_start=None):
+def solve(world, name, items, order_start=None, people=()):
+    out = solve_all(world, name, items, order_start, people)
+    if out:
+        f = Floor(world, name)
+        for p in out: p['warps'] = sorted([list(w) for w in f.warps])  # the warp tiles that fire as soon as you step on them
+    return out
+
+def solve_all(world, name, items, order_start=None, people=()):
     """The puzzles on one map: a list of {kind, title, from, to, path, steps, ...}. `items`: [{'x','y','name'}]."""
     g = world.grid(name)
     if not g: return []
@@ -196,28 +219,34 @@ def solve(world, name, items, order_start=None):
     if not kinds & {'ice', 'spin', 'thin', 'cracked'}: return []
     out = []
     m = world.maps[name]
-    warps = sorted(f.warps)
+    warps = sorted(f.allwarps)
     starts = ([order_start] if order_start else []) + [w for w in warps if w != order_start]
     goals = []  # (label, stand tiles, kind)
     for w in warps: goals.append(('the way out at', {w}, 'exit', w))
     for it in items:
         st = {(it['x'] + dx, it['y'] + dy) for dx, dy in DIRS.values()}
         goals.append((it['name'], {t for t in st if f.inside(*t) and f.open(*t)}, 'item', (it['x'], it['y'])))
+    for it in people:  # trainers stand still, so you stop next to them
+        st = {(it['x'] + dx, it['y'] + dy) for dx, dy in DIRS.values()}
+        goals.append((it['name'], {t for t in st if f.inside(*t) and f.open(*t)}, 'trainer', (it['x'], it['y'])))
     if kinds & {'ice', 'spin'}:
         kind = 'ice' if 'ice' in kinds else 'spin'
-        for s in starts[:6]:
+        for s in starts[:6]:  # from where you come in first, then the other doors
             prev = bfs_slide(f, s, None)
             for label, stand, gk, pos in goals:
-                if pos == s: continue
+                if pos == s or any(o['to'] == list(pos) for o in out): continue  # one route per goal
                 hit = [t for t in stand if t in prev]
                 if not hit: continue
                 end = min(hit, key=lambda t: len(route(prev, t)))
                 seq = route(prev, end)
                 if len(seq) < 3 or not uses_forced(f, [t for _, _, tl in seq for t in tl]): continue
-                pts = [list(s)] + [list(tl[-1]) for _, _, tl in seq]
-                out.append({'kind': kind, 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk == 'item' else None,
-                            'path': pts, 'steps': runs(seq)})
-    if 'thin' in kinds:
+                pts, stops, dirs, marks = [list(s)], [0], [], []
+                for _, d, tl in seq:  # every tile crossed, with the legs' stops marked
+                    pts += [list(t) for t in tl]; stops.append(len(pts) - 1); dirs.append(d)
+                    if len(tl) > 1: marks.append(len(pts) - 1)
+                out.append({'kind': kind, 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk != 'exit' else None,
+                            'path': pts, 'stops': stops, 'dirs': dirs, 'marks': marks + ([len(pts) - 1] if (len(pts) - 1) not in marks else []), 'steps': runs(seq)})
+    if 'thin' in kinds and world.game == 'emerald' and name.startswith('SootopolisCity_Gym'):  # (FireRed's Icefall thin ice never breaks)
         out += thin_ice(world, name, f, starts)
     if 'cracked' in kinds:
         for s in starts[:6]:
@@ -230,8 +259,8 @@ def solve(world, name, items, order_start=None):
                 if not any(f.kind(*t) == 'cracked' for t in p): continue
                 if any(t in walk_bfs(f, s, no_cracked=True) for t in stand | {pos} if gk == 'exit' or t != pos): continue  # a way round
                 if any(o['from'] == list(pos) and o['to'] == list(s) for o in out) and gk == 'exit': continue  # same trip the other way
-                out.append({'kind': 'cracked', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk == 'item' else None,
-                            'path': [list(t) for t in p], 'steps': walk_runs(p)})
+                out.append({'kind': 'cracked', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk != 'exit' else None,
+                            'path': [list(t) for t in p], 'steps': ['Ride the Mach Bike and hold B the whole way (a slower step drops you through the floor)'] + walk_runs(p)})
     return out[:8]
 
 def thin_ice(world, name, f, starts):
