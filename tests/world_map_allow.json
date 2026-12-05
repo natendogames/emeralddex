@@ -1,0 +1,18 @@
+{
+  "edges": [
+    {
+      "maps": [
+        "Route102",
+        "PetalburgCity"
+      ],
+      "why": "the game's own offsets around the Petalburg - Route 102 - Oldale - Route 103 - Route 110 - Mauville - Route 117 loop don't add up exactly: 2 rows off"
+    }
+  ],
+  "overlaps": [],
+  "notOnMap": [
+    {
+      "loc": "ss-tidal",
+      "why": "a ship between Slateport and Lilycove, hosted on Slateport on the Town map; its decks aren't outdoors"
+    }
+  ]
+}
