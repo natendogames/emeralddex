@@ -315,7 +315,7 @@ for name in sorted(maps):
             get, give, nick = trades[mm.group(1)]
             add_gift((lid, 'trade', f'Trade: give {species_const[give]}, get {species_const[get]} ("{title(nick)}")', area, who(label, name), get), name, label)
 # Kecleon hiding on Routes 119 and 120 share one script in data/scripts/kecleon.inc
-for lid in ('route-119', 'route-120', 'fortree-city'):  # (Fortree's Kecleon blocks the way to the Gym)
+for lid in ('route-119', 'route-120'):
     statics.setdefault((lid, 'Outside', 'KECLEON', '30'), True)
 
 EXTRA_GIFTS = [
@@ -386,7 +386,6 @@ for sp in ('TREECKO', 'TORCHIC', 'MUDKIP'):
     locs['route-101']['encounters'].append({**mon('SPECIES_' + sp), 'method': 'gift', 'levels': '5', 'area': 'Outside',
                                             'notes': "Starter: choose one from Professor Birch's bag. Get the other two by trading."})
 STATIC_AFTER = {('route-119', 'KECLEON'): ('route-120', 'Invisible until you have the Devon Scope from Steven on Route 120.'),
-               ('fortree-city', 'KECLEON'): ('route-120', 'Invisible and blocking the way to the Gym until you use the Devon Scope on it (Steven gives it on Route 120).'),
                ('route-120', 'KECLEON'): ('route-120', 'Invisible until you have the Devon Scope from Steven on the bridge.'),
                'RAYQUAZA': ('sootopolis-city', 'Asleep at the top until the story wakes it; back at the top and catchable once it has calmed Groudon and Kyogre in Sootopolis. Needs the Mach Bike. Save first.')}
 for (lid, area, sp, lvl) in statics:
@@ -1237,7 +1236,8 @@ for name in sorted(maps):
         if mm and mm.group(1) == 'KECLEON': fought |= set(re.findall(r'\b(LOCALID_\w+)', body))
         if not mm or mm.group(1) == 'KECLEON': continue  # Kecleon: below, by its sprite
         ps = scripts_at.positions(name, label=l)
-        if not ps: continue
+        # (no event runs this label directly, e.g. Sudowoodo's battle is called from its own script: use the sprite)
+        if not ps and not any(alnum(o.get('graphics_id', '').replace('OBJ_EVENT_GFX_', '')).startswith(alnum(mm.group(1))) for o in objs): continue
         # the marker goes on the Pokémon (or the fake item ball), not on a person in the scene or the tile that starts it
         looks = lambda o: o.get('graphics_id', '').endswith('_BALL') or alnum(o.get('graphics_id', '').replace('OBJ_EVENT_GFX_', '')).startswith(alnum(mm.group(1)))
         at = {p[:2] for p in ps}
@@ -1255,10 +1255,9 @@ for name in sorted(maps):
                         'note': ('Looks like an item ball: it attacks when you check it. ' if ball else 'One-off battle. ') + 'Save first.'},
                         row, SPECIAL_LATER.get((lid, mm.group(1))))
     # the invisible Kecleon (the Devon Scope shows them): not the ones kept as pets in houses
-    scope = {p[:2] for p in scripts_at.positions(name, contains=r'ITEM_DEVON_SCOPE|BattleKecleon')}
     for o in objs:
         p = (o['x'], o['y'], o.get('elevation') or 0, 'object_events', o.get('flag'))
-        if o.get('graphics_id') == 'OBJ_EVENT_GFX_KECLEON' and (o.get('script') in KECLEON_INC or (o['x'], o['y']) in scope or o.get('local_id') in fought):
+        if o.get('graphics_id') == 'OBJ_EVENT_GFX_KECLEON' and (o.get('script') in KECLEON_INC or o.get('local_id') in fought):
             row = next((e for e in loc['encounters'] if e['method'] == 'static' and e['name'] == 'Kecleon'), None)
             add_special(name, [p], {'k': 'mon', 'name': 'Kecleon (Lv 30)', 'dex': mon('SPECIES_KECLEON')['dex'],
                                     'note': 'Invisible: it blocks the way until you use the Devon Scope on it, then it attacks. One-off battle.'}, row)
