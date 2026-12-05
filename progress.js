@@ -74,7 +74,7 @@ function needMet(need, after) {
   if (after) return storyDone(after);
   return false;
 }
-const thingOpen = x => needMet(x.need || x.reach, x.after || x.stage);
+const thingOpen = x => needMet(x.need || x.reach, x.after || (typeof x.stage === 'string' ? x.stage : undefined));
 // An encounter row waiting on a rod, a field move or a story point
 function encOpen(locId, e) {
   if (!e) return false;
@@ -121,7 +121,6 @@ function storyEventCard(loc) {
   return `<div class="card" data-toc="Story"><h2>Story</h2>${checkRow(k, on, esc(t), on ? 'Done: things waiting on this are open' : 'Tick this when it is done to open what was waiting on it')}</div>`;
 }
 // ---------- the Game progress page ----------
-const PROG_STORY = ['route-103', 'rustboro-city', 'dewford-town', 'mauville-city', 'mt-chimney', 'lavaridge-town', 'petalburg-city', 'route-119', 'fortree-city', 'magma-hideout', 'aqua-hideout', 'mossdeep-city', 'seafloor-cavern', 'sky-pillar', 'sootopolis-city', 'victory-road', 'pokemon-league'];
 function lockedCounts() {
   const out = { items: 0, gifts: 0, trainers: 0, mons: 0 };
   for (const loc of Object.values(state.locations)) {
