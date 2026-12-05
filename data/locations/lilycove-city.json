@@ -82,9 +82,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "hidden-outside-heart-scale",
@@ -106,9 +106,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "4"
+   "lbl": "5"
   },
   {
    "id": "hidden-outside-pok-ball",
@@ -118,9 +118,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   }
  ],
  "gifts": [
@@ -131,10 +131,10 @@
    "where": "House 2",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-contest-lobby-pok-block-case",

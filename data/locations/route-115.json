@@ -110,9 +110,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "outside-tm01",
@@ -126,9 +126,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    5
    ],
-   "lbl": "5"
+   "lbl": "6"
   },
   {
    "id": "outside-iron",
@@ -166,9 +166,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    0
    ],
-   "lbl": "4"
+   "lbl": "1"
   },
   {
    "id": "outside-heal-powder",
@@ -182,9 +182,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   },
   {
    "id": "hidden-outside-heart-scale",
@@ -194,9 +194,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   }
  ],
  "gifts": [],
@@ -265,9 +265,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Psychic",
@@ -331,9 +331,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    0
    ],
-   "lbl": "D"
+   "lbl": "A"
   },
   {
    "class": "Black Belt",
@@ -371,9 +371,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Battle Girl",
@@ -437,9 +437,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    3
    ],
-   "lbl": "A"
+   "lbl": "D"
   },
   {
    "class": "Expert",
@@ -481,9 +481,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "H"
+   "lbl": "G"
   },
   {
    "class": "Triathlete",
@@ -554,9 +554,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    5
    ],
-   "lbl": "I"
+   "lbl": "F"
   },
   {
    "class": "Black Belt",
@@ -624,9 +624,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    4
    ],
-   "lbl": "J"
+   "lbl": "E"
   },
   {
    "class": "Ninja Boy",
@@ -691,9 +691,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "G"
+   "lbl": "H"
   },
   {
    "class": "Psychic",
@@ -758,9 +758,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    9
    ],
-   "lbl": "E"
+   "lbl": "J"
   },
   {
    "class": "Battle Girl",
@@ -828,9 +828,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    8
    ],
-   "lbl": "F"
+   "lbl": "I"
   }
  ],
  "mapCount": 1,

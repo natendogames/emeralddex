@@ -28,9 +28,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-scott-s-house-lansat-berry",
@@ -39,7 +39,7 @@
    "where": "Scott's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -51,7 +51,7 @@
    "where": "Scott's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"

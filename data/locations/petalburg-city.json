@@ -72,9 +72,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "outside-ether",
@@ -88,9 +88,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "hidden-outside-rare-candy",
@@ -104,9 +104,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   }
  ],
  "gifts": [
@@ -121,7 +121,7 @@
    "stage": 29,
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -137,7 +137,7 @@
    "stage": 29,
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -188,10 +188,10 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
-    7
+    0,
+    1
    ],
-   "lbl": "H"
+   "lbl": "B"
   },
   {
    "class": "Cool Trainer",
@@ -230,10 +230,10 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
-    6
+    0,
+    0
    ],
-   "lbl": "G"
+   "lbl": "A"
   },
   {
    "class": "Cool Trainer",
@@ -273,10 +273,10 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
-    5
+    0,
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Cool Trainer",
@@ -315,10 +315,10 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
-    4
+    0,
+    2
    ],
-   "lbl": "E"
+   "lbl": "C"
   },
   {
    "class": "Cool Trainer",
@@ -357,7 +357,7 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
+    0,
     3
    ],
    "lbl": "D"
@@ -394,10 +394,10 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
-    2
+    0,
+    6
    ],
-   "lbl": "C"
+   "lbl": "G"
   },
   {
    "class": "Cool Trainer",
@@ -431,10 +431,10 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    5
    ],
-   "lbl": "B"
+   "lbl": "F"
   },
   {
    "class": "Leader",
@@ -563,10 +563,10 @@
    "later": true,
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    7
    ],
-   "lbl": "A"
+   "lbl": "H"
   }
  ],
  "mapCount": 2,

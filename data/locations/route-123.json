@@ -124,9 +124,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "4"
+   "lbl": "3"
   },
   {
    "id": "outside-ultra-ball",
@@ -136,25 +136,13 @@
    "map": true,
    "mo": [
     0,
-    0
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "outside-elixir",
    "name": "Elixir",
-   "hidden": false,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    4
-   ],
-   "lbl": "5"
-  },
-  {
-   "id": "outside-pp-up",
-   "name": "PP Up",
    "hidden": false,
    "where": "Outside",
    "map": true,
@@ -165,6 +153,18 @@
    "lbl": "7"
   },
   {
+   "id": "outside-pp-up",
+   "name": "PP Up",
+   "hidden": false,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    4
+   ],
+   "lbl": "5"
+  },
+  {
    "id": "outside-revival-herb",
    "name": "Revival Herb",
    "hidden": false,
@@ -172,9 +172,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    5
    ],
-   "lbl": "10"
+   "lbl": "6"
   },
   {
    "id": "hidden-outside-super-repel",
@@ -184,9 +184,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    7
    ],
-   "lbl": "3"
+   "lbl": "8"
   },
   {
    "id": "hidden-outside-revive",
@@ -208,9 +208,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    8
    ],
-   "lbl": "8"
+   "lbl": "9"
   },
   {
    "id": "hidden-outside-pp-up",
@@ -220,9 +220,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    10
    ],
-   "lbl": "9"
+   "lbl": "11"
   },
   {
    "id": "hidden-outside-rare-candy",
@@ -232,9 +232,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    11
    ],
-   "lbl": "11"
+   "lbl": "12"
   }
  ],
  "gifts": [
@@ -246,9 +246,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    9
    ],
-   "lbl": "6"
+   "lbl": "10"
   },
   {
    "id": "item-berry-master-s-house-spelon-berry",
@@ -257,7 +257,7 @@
    "where": "Berry Master's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -269,7 +269,7 @@
    "where": "Berry Master's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -281,7 +281,7 @@
    "where": "Berry Master's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -293,7 +293,7 @@
    "where": "Berry Master's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -305,7 +305,7 @@
    "where": "Berry Master's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -403,9 +403,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    10
    ],
-   "lbl": "G"
+   "lbl": "K"
   },
   {
    "class": "Guitarist",
@@ -469,9 +469,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    9
    ],
-   "lbl": "L"
+   "lbl": "J"
   },
   {
    "class": "Bird Keeper",
@@ -534,9 +534,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    8
    ],
-   "lbl": "P"
+   "lbl": "I"
   },
   {
    "class": "Cool Trainer",
@@ -686,9 +686,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    7
    ],
-   "lbl": "F"
+   "lbl": "H"
   },
   {
    "class": "Psychic",
@@ -753,9 +753,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    6
    ],
-   "lbl": "K"
+   "lbl": "G"
   },
   {
    "class": "Expert",
@@ -821,9 +821,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    5
    ],
-   "lbl": "O"
+   "lbl": "F"
   },
   {
    "class": "Twins",
@@ -888,9 +888,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Aroma Lady",
@@ -953,9 +953,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    2
    ],
-   "lbl": "E"
+   "lbl": "C"
   },
   {
    "class": "Bug Catcher",
@@ -994,9 +994,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Cooltrainer",
@@ -1038,9 +1038,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Parasol Lady",
@@ -1079,9 +1079,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    15
    ],
-   "lbl": "M"
+   "lbl": "P"
   },
   {
    "class": "Ninja Boy",
@@ -1120,9 +1120,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    14
    ],
-   "lbl": "J"
+   "lbl": "O"
   },
   {
    "class": "Psychic",
@@ -1161,9 +1161,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    13
    ],
-   "lbl": "I"
+   "lbl": "N"
   },
   {
    "class": "Collector",
@@ -1228,9 +1228,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    11
    ],
-   "lbl": "N"
+   "lbl": "L"
   },
   {
    "class": "Hex Maniac",
@@ -1293,9 +1293,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    12
    ],
-   "lbl": "H"
+   "lbl": "M"
   }
  ],
  "mapCount": 2,

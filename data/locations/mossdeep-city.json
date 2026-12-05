@@ -126,10 +126,10 @@
    "where": "Gym",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-house-3-super-rod",
@@ -138,10 +138,10 @@
    "where": "House 3",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "item-space-center-1f-sun-stone",
@@ -150,10 +150,10 @@
    "where": "Space Center 1F",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-steven-s-house-hm08",
@@ -173,10 +173,10 @@
    "stage": 70.5,
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   }
  ],
  "trainers": [
@@ -216,10 +216,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    12
+    0,
+    3
    ],
-   "lbl": "M"
+   "lbl": "D"
   },
   {
    "class": "Psychic",
@@ -257,10 +257,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    13
+    0,
+    6
    ],
-   "lbl": "N"
+   "lbl": "G"
   },
   {
    "class": "Psychic",
@@ -298,10 +298,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    10
+    0,
+    4
    ],
-   "lbl": "K"
+   "lbl": "E"
   },
   {
    "class": "Hex Maniac",
@@ -339,10 +339,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    11
+    0,
+    2
    ],
-   "lbl": "L"
+   "lbl": "C"
   },
   {
    "class": "Psychic",
@@ -380,10 +380,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    9
+    0,
+    7
    ],
-   "lbl": "J"
+   "lbl": "H"
   },
   {
    "class": "Psychic",
@@ -421,10 +421,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    8
+    0,
+    5
    ],
-   "lbl": "I"
+   "lbl": "F"
   },
   {
    "class": "Psychic",
@@ -462,10 +462,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    7
+    0,
+    9
    ],
-   "lbl": "H"
+   "lbl": "J"
   },
   {
    "class": "Gentleman",
@@ -502,10 +502,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    6
+    0,
+    8
    ],
-   "lbl": "G"
+   "lbl": "I"
   },
   {
    "class": "Hex Maniac",
@@ -543,10 +543,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    3
+    0,
+    10
    ],
-   "lbl": "D"
+   "lbl": "K"
   },
   {
    "class": "Psychic",
@@ -583,10 +583,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    2
+    0,
+    11
    ],
-   "lbl": "C"
+   "lbl": "L"
   },
   {
    "class": "Psychic",
@@ -624,7 +624,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "A"
@@ -664,7 +664,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     1
    ],
    "lbl": "B"
@@ -793,10 +793,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
-    4
+    0,
+    12
    ],
-   "lbl": "E"
+   "lbl": "M"
   },
   {
    "class": "Team Magma",
@@ -834,10 +834,10 @@
    "area": "Space Center 1F",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    14
    ],
-   "lbl": "A"
+   "lbl": "O"
   },
   {
    "class": "Magma Leader",
