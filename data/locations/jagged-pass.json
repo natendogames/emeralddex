@@ -33,9 +33,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "hidden-outside-full-heal",
@@ -57,9 +57,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   }
  ],
  "gifts": [],
@@ -125,9 +125,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "B"
+   "lbl": "D"
   },
   {
    "class": "Picnicker",
@@ -165,9 +165,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    2
    ],
-   "lbl": "E"
+   "lbl": "C"
   },
   {
    "class": "Triathlete",
@@ -295,9 +295,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    1
    ],
-   "lbl": "D"
+   "lbl": "B"
   },
   {
    "class": "Team Magma",
@@ -361,9 +361,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    4
    ],
-   "lbl": "C"
+   "lbl": "E"
   },
   {
    "class": "Hiker",

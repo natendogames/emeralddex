@@ -85,9 +85,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-gym-tm08",
@@ -96,10 +96,10 @@
    "where": "Gym",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-hall-tm36",
@@ -112,10 +112,10 @@
    "stage": 29,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-house-2-silk-scarf",
@@ -124,7 +124,7 @@
    "where": "House 2",
    "map": true,
    "mo": [
-    3,
+    0,
     0
    ],
    "lbl": "1"
@@ -167,7 +167,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "A"
@@ -208,7 +208,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     1
    ],
    "lbl": "B"
@@ -249,7 +249,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     2
    ],
    "lbl": "C"
@@ -290,7 +290,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     3
    ],
    "lbl": "D"
@@ -331,7 +331,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     4
    ],
    "lbl": "E"
@@ -372,7 +372,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     5
    ],
    "lbl": "F"
@@ -474,7 +474,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    1,
+    0,
     6
    ],
    "lbl": "G"
