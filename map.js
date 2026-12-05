@@ -52,7 +52,7 @@ function renderMap(arg) {
   // crop to the squares in use (with room for labels) so the map fills the screen
   const xs = groups.map(g => g.x), ys = groups.map(g => g.y);
   const X0 = Math.min(...xs) * C - 4, Y0 = Math.min(...ys) * C - 4, W = (Math.max(...xs) + 1) * C - X0 + 4, H = (Math.max(...ys) + 1) * C - Y0 + 10;
-  view.innerHTML = `<div class="chips" style="margin-bottom:10px">${regions.map(r => `<a class="chip ${r === region ? 'on' : ''}" href="#/map/${encodeURIComponent(r)}">${esc(r)}</a>`).join('')}</div>
+  view.innerHTML = `<div class="chips" style="margin-bottom:10px"><a class="chip" href="#/world">World map</a>${regions.map(r => `<a class="chip ${r === region ? 'on' : ''}" href="#/map/${encodeURIComponent(r)}">${esc(r)}</a>`).join('')}</div>
     <div class="card mapcard"><svg viewBox="${X0} ${Y0} ${W} ${H}" class="townmap" role="img" aria-label="${esc(region)} town map">${rects}</svg>
     <p class="note">Tap a square to open that place. Towns are labelled (Lr = Littleroot, Ly = Lilycove, Lv = Lavaridge, Md = Mossdeep, Pb = Petalburg, Pc = Pacifidlog, EG = Ever Grande, BF = Battle Frontier). Darker green = more done; outlined = where you are; a red dot means a cave or building shares the square.</p></div>
     ${sel ? `<div class="card">${sel.locs.map(l => { const x = locStats(state.locations[l]); return `<a class="card loc" href="#/loc/${l}"><div class="name">${esc(state.locations[l].name)}<div class="meta">${x.done}/${x.total} done</div>${bar(x.done, x.total)}</div><span>&rsaquo;</span></a>`; }).join('')}</div>` : ''}`;
