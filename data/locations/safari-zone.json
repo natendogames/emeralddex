@@ -644,9 +644,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    4
    ],
-   "lbl": "9"
+   "lbl": "5"
   },
   {
    "id": "hidden-northeast-rare-candy",
@@ -660,9 +660,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "7"
+   "lbl": "8"
   },
   {
    "id": "hidden-northeast-zinc",
@@ -676,9 +676,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    3
    ],
-   "lbl": "8"
+   "lbl": "4"
   },
   {
    "id": "northwest-tm22",
@@ -704,9 +704,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "4"
+   "lbl": "6"
   },
   {
    "id": "hidden-southeast-pp-up",
@@ -720,9 +720,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    6
    ],
-   "lbl": "5"
+   "lbl": "7"
   },
   {
    "id": "hidden-southeast-full-restore",
@@ -736,9 +736,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    8
    ],
-   "lbl": "6"
+   "lbl": "9"
   },
   {
    "id": "southwest-max-revive",
