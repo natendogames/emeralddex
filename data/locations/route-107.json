@@ -333,9 +333,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "E"
+   "lbl": "D"
   },
   {
    "class": "Triathlete",
@@ -373,9 +373,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Swimmer",
@@ -413,9 +413,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   }
  ],
  "mapCount": 1,
