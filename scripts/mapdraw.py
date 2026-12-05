@@ -8,7 +8,7 @@ that has a spot with map: true.
 
 Exits: every door and walkable map edge gets a label with where it leads (exits()), linking to that map.
 
-Special spots (specials, zones): one-off wild battles (legendaries, Kecleon, Pokémon disguised as item balls) and
+Special spots (special, ground): one-off wild battles (legendaries, Kecleon, Pokémon disguised as item balls) and
 berry trees come from the build as markers; Dive spots and Mach/Acro Bike tiles are worked out here from tile
 behaviour, as runs along a row ([x, y, length, kind], kind d dive, m Mach Bike, r Acro Bike), drawn over the tiles.
 
@@ -287,7 +287,7 @@ def write(world, item_pos, locs, out, place_maps, trainer_pos, gift_pos=None, sp
             'items': items, 'trainers': trainers, 'gifts': gifts, 'objects': objs,
             'doors': [list(d) for d in sorted({(e['x'], e['y']) for e in m.get('warp_events') or [] if isinstance(e.get('x'), int)})],
             'signs': [list(s) for s in sorted({(e['x'], e['y']) for e in m.get('bg_events') or [] if e.get('type') == 'sign' and isinstance(e.get('x'), int)})],
-            'special': sorted(special, key=lambda s: (bool(s.get('later')), s['y'], s['x'])), 'zones': zones(world, cells, w, h, zk),
+            'special': sorted(special, key=lambda s: (bool(s.get('later')), s['y'], s['x'])), 'ground': zones(world, cells, w, h, zk),
             'exits': exits(world, name, w, h, lambda x, y: cls(cells[y * w + x][0], cells[y * w + x][2]) == '#', place_maps, locs)})
     for lid, ms in files.items():
         srt = lambda t: (bool(t.get('later')), t['_s'], t['_k'], t['y'], t['x'])

@@ -148,7 +148,7 @@ function spotSvg(m, loc, target, checks, opts) {
     else r += spotPerson(cx, cy, 'var(--map-person)');
   }
   // special ground: deep water you can Dive in, Mach Bike slopes, Acro Bike rails (plain tinted strips over the tiles)
-  for (const [x, y, n, k] of m.zones || []) r += `<rect x="${x * T}" y="${y * T}" width="${n * T}" height="${T}" fill="${SPOT_ZONE[k][0]}" opacity=".55"/>`;
+  for (const [x, y, n, k] of m.ground || []) r += `<rect x="${x * T}" y="${y * T}" width="${n * T}" height="${T}" fill="${SPOT_ZONE[k][0]}" opacity=".55"/>`;
   // one-off battles and berry trees: plain coloured shapes (a star, a berry), numbered by nothing: tap for the note
   for (const sp of m.special || []) {
     const cx = sp.x * T + 4, cy = sp.y * T + 4, col = sp.later ? 'var(--map-special-later)' : 'var(--map-special)';
@@ -248,9 +248,8 @@ const SPOT_LEGEND = `<div class="card spotlegend"><span><i style="background:var
     <span><i class="dot" style="background:var(--map-gift)"></i>Gives you something</span><span><i class="dot" style="background:var(--map-trainer)"></i>Trainer</span><span><i class="dot" style="background:var(--map-done)"></i>Beaten trainer</span><span><i class="dot" style="background:var(--map-person)"></i>Other person</span>
     <span><i style="background:var(--map-grass)"></i>Tall grass</span><span><i style="background:var(--map-water)"></i>Water</span><span><i style="background:var(--map-wall)"></i>Wall, tree or rock</span>
     <span><i style="background:var(--map-door)"></i>Door or exit</span><span><i style="background:var(--map-exit)"></i>Where a way out leads (tap it)</span><span><i style="background:var(--map-sign)"></i>Sign</span><span><i style="background:var(--map-ledge)"></i>Ledge (jump down)</span>
-    <span><i class="star"></i>One-off battle (legendary, hidden or disguised Pokémon)</span><span><i class="dot" style="background:var(--map-berry)"></i>Berry tree or soft soil</span>
-    <span><i style="background:var(--map-dive)"></i>Dive spot (deep water)</span><span><i style="background:var(--map-mach)"></i>Mach Bike slope</span><span><i style="background:var(--map-acro)"></i>Acro Bike rail or slope</span>
-    <span><i class="tri"></i>Tree to Cut</span><span><i class="dot" style="background:var(--map-rock)"></i>Rock or boulder</span>
+    <span data-sp="mon"><i class="star"></i>One-off battle (legendary, hidden or disguised Pokémon)</span><span data-sp="berry"><i class="dot" style="background:var(--map-berry)"></i>Berry tree or soft soil</span>
+    <span data-sp="d"><i style="background:var(--map-dive)"></i>Dive spot (deep water)</span><span data-sp="m"><i style="background:var(--map-mach)"></i>Mach Bike slope</span><span data-sp="r"><i style="background:var(--map-acro)"></i>Acro Bike rail or slope</span>
     <span><i class="hatch"></i>Come back later (the label says what it needs)</span><span><i class="route"></i>The way through on a first visit</span></div>`;
 async function renderSpot(locId, target) {
   const loc = state.locations[locId];
@@ -299,7 +298,8 @@ async function renderSpot(locId, target) {
   const opts = spotOpts();
   if (maps.some(m => m.zones || m.route)) html += spotOptsHtml(opts);
   for (const m of maps) html += `${maps.length > 1 || !target ? `<h2 id="map-${esc(m.map)}">${esc(m.where)}</h2>` : ''}<div class="card spotcard" data-map="${esc(m.map)}">${spotSvg(m, loc, target, s.checks, opts)}</div>`;
-  html += after + SPOT_LEGEND + `<p class="note">Drawn from the game's map data. ${target ? `<a href="#/spot/${locId}/all">Whole map of ${esc(loc.name)}</a> · ` : ''}<a href="#/loc/${locId}">Back to ${esc(loc.name)}</a></p>`;
+  const has = new Set(d.maps.flatMap(m => [...(m.special || []).map(x => x.k), ...(m.ground || []).map(z => z[3])]));  // only what these maps show
+  html += after + SPOT_LEGEND.replace(/<span data-sp="(\w+)">.*?<\/span>/g, (all, k) => has.has(k) ? all : '') + `<p class="note">Drawn from the game's map data. ${target ? `<a href="#/spot/${locId}/all">Whole map of ${esc(loc.name)}</a> · ` : ''}<a href="#/loc/${locId}">Back to ${esc(loc.name)}</a></p>`;
   view.innerHTML = html;
   // a big map scrolls inside its box: centre the selected marker there, and keep the page itself at the top
   // a trainer card you had open over the map stays open when the page redraws (after ticking a box)
