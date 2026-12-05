@@ -355,7 +355,7 @@
    "where": "Room 9",
    "map": true,
    "mo": [
-    2,
+    0,
     0
    ],
    "lbl": "1"
@@ -464,10 +464,10 @@
    "area": "Room 3",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Aqua Leader",

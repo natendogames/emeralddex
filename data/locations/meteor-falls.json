@@ -452,9 +452,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "1f-1r-moon-stone",
@@ -492,9 +492,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "4"
+   "lbl": "5"
   },
   {
    "id": "b1f-2r-tm02",
@@ -507,10 +507,10 @@
    "stage": 64.5,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   }
  ],
  "gifts": [],
@@ -581,7 +581,7 @@
    "reach": "Waterfall (HM07 from Wallace, used with the Rain Badge from Juan)",
    "map": true,
    "mo": [
-    1,
+    0,
     1
    ],
    "lbl": "B"
@@ -651,7 +651,7 @@
    "reach": "Waterfall (HM07 from Wallace, used with the Rain Badge from Juan)",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "A"
@@ -834,10 +834,10 @@
    "later": true,
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    3
    ],
-   "lbl": "A"
+   "lbl": "D"
   }
  ],
  "mapCount": 4,

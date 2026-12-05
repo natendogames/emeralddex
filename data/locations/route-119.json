@@ -242,9 +242,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    14
    ],
-   "lbl": "13"
+   "lbl": "15"
   },
   {
    "id": "outside-elixir-2",
@@ -302,9 +302,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    11
    ],
-   "lbl": "11"
+   "lbl": "12"
   }
  ],
  "gifts": [
@@ -317,9 +317,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    12
    ],
-   "lbl": "12"
+   "lbl": "13"
   },
   {
    "id": "mon-weather-institute-2f-castform-lv-25",
@@ -328,10 +328,10 @@
    "where": "Weather Institute 2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    10
    ],
-   "lbl": "1"
+   "lbl": "11"
   }
  ],
  "trainers": [
@@ -1234,9 +1234,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    17
    ],
-   "lbl": "P"
+   "lbl": "R"
   },
   {
    "class": "Guitarist",
@@ -1275,9 +1275,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    16
    ],
-   "lbl": "O"
+   "lbl": "Q"
   },
   {
    "class": "Ninja Boy",
@@ -1343,9 +1343,9 @@
    "map": true,
    "mo": [
     0,
-    16
+    18
    ],
-   "lbl": "Q"
+   "lbl": "S"
   },
   {
    "class": "Rival",
@@ -1907,10 +1907,10 @@
    "area": "Weather Institute 1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    14
    ],
-   "lbl": "A"
+   "lbl": "O"
   },
   {
    "class": "Aqua Admin",
@@ -1972,10 +1972,10 @@
    "area": "Weather Institute 2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    15
    ],
-   "lbl": "A"
+   "lbl": "P"
   }
  ],
  "mapCount": 3,

@@ -104,10 +104,10 @@
    "stage": 64.5,
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-house-1-tm31",
@@ -120,10 +120,10 @@
    "stage": 64.5,
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "item-lotad-and-seedot-house-elixir",
@@ -136,10 +136,10 @@
    "stage": 64.5,
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   }
  ],
  "trainers": [
@@ -295,7 +295,7 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "A"
@@ -341,10 +341,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Lass",
@@ -385,10 +385,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Pokéfan",
@@ -459,10 +459,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    3
+    0,
+    4
    ],
-   "lbl": "D"
+   "lbl": "E"
   },
   {
    "class": "Lady",
@@ -534,10 +534,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Pokéfan",
@@ -637,10 +637,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    4
+    0,
+    5
    ],
-   "lbl": "E"
+   "lbl": "F"
   },
   {
    "class": "Beauty",
@@ -683,10 +683,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    6
+    0,
+    7
    ],
-   "lbl": "G"
+   "lbl": "H"
   },
   {
    "class": "Beauty",
@@ -777,10 +777,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    5
+    0,
+    6
    ],
-   "lbl": "F"
+   "lbl": "G"
   },
   {
    "class": "Lass",
@@ -849,10 +849,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    7
+    0,
+    8
    ],
-   "lbl": "H"
+   "lbl": "I"
   },
   {
    "class": "Lady",
@@ -898,10 +898,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    9
+    0,
+    10
    ],
-   "lbl": "J"
+   "lbl": "K"
   },
   {
    "class": "Beauty",
@@ -968,10 +968,10 @@
    "reach": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "map": true,
    "mo": [
-    2,
-    8
+    0,
+    9
    ],
-   "lbl": "I"
+   "lbl": "J"
   }
  ],
  "mapCount": 5,

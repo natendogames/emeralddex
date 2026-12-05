@@ -96,10 +96,10 @@
    "where": "Battle Tent Lobby",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "item-harbor-deepseatooth",
@@ -112,10 +112,10 @@
    "stage": 48,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   },
   {
    "id": "item-harbor-deepseascale",
@@ -128,10 +128,10 @@
    "stage": 48,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   },
   {
    "id": "item-oceanic-museum-1f-tm46",
@@ -140,10 +140,10 @@
    "where": "Oceanic Museum 1F",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-pok-mon-fan-club-red-scarf",
@@ -152,10 +152,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-pok-mon-fan-club-blue-scarf",
@@ -164,10 +164,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-pok-mon-fan-club-pink-scarf",
@@ -176,10 +176,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-pok-mon-fan-club-green-scarf",
@@ -188,10 +188,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-pok-mon-fan-club-yellow-scarf",
@@ -200,10 +200,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-pok-mon-fan-club-soothe-bell",
@@ -212,10 +212,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    5,
-    1
+    0,
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   }
  ],
  "trainers": [
@@ -255,7 +255,7 @@
    "area": "Oceanic Museum 2F",
    "map": true,
    "mo": [
-    4,
+    0,
     0
    ],
    "lbl": "A"

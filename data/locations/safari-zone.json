@@ -628,9 +628,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "northeast-nugget",
@@ -643,10 +643,10 @@
    "stage": 70,
    "map": true,
    "mo": [
-    1,
-    2
+    0,
+    8
    ],
-   "lbl": "3"
+   "lbl": "9"
   },
   {
    "id": "hidden-northeast-rare-candy",
@@ -659,10 +659,10 @@
    "stage": 70,
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    6
    ],
-   "lbl": "2"
+   "lbl": "7"
   },
   {
    "id": "hidden-northeast-zinc",
@@ -675,10 +675,10 @@
    "stage": 70,
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    7
    ],
-   "lbl": "1"
+   "lbl": "8"
   },
   {
    "id": "northwest-tm22",
@@ -687,10 +687,10 @@
    "where": "Northwest",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "southeast-big-pearl",
@@ -703,10 +703,10 @@
    "stage": 70,
    "map": true,
    "mo": [
-    3,
-    2
+    0,
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "hidden-southeast-pp-up",
@@ -719,10 +719,10 @@
    "stage": 70,
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "hidden-southeast-full-restore",
@@ -735,10 +735,10 @@
    "stage": 70,
    "map": true,
    "mo": [
-    3,
-    1
+    0,
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   },
   {
    "id": "southwest-max-revive",
@@ -747,7 +747,7 @@
    "where": "Southwest",
    "map": true,
    "mo": [
-    4,
+    0,
     0
    ],
    "lbl": "1"

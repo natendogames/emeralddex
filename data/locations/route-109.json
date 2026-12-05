@@ -88,9 +88,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "9"
+   "lbl": "10"
   },
   {
    "id": "outside-potion",
@@ -124,9 +124,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "7"
+   "lbl": "8"
   },
   {
    "id": "hidden-outside-great-ball",
@@ -176,9 +176,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    8
    ],
-   "lbl": "8"
+   "lbl": "9"
   }
  ],
  "gifts": [
@@ -201,10 +201,10 @@
    "where": "Seashore House",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "item-seashore-house-soda-pop",
@@ -213,10 +213,10 @@
    "where": "Seashore House",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   }
  ],
  "trainers": [
@@ -286,9 +286,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    16
    ],
-   "lbl": "M"
+   "lbl": "Q"
   },
   {
    "class": "Fisherman",
@@ -359,9 +359,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    15
    ],
-   "lbl": "N"
+   "lbl": "P"
   },
   {
    "class": "Young Couple",
@@ -430,9 +430,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    13
    ],
-   "lbl": "K"
+   "lbl": "N"
   },
   {
    "class": "Swimmer",
@@ -526,9 +526,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    12
    ],
-   "lbl": "J"
+   "lbl": "M"
   },
   {
    "class": "Swimmer",
@@ -597,9 +597,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    11
    ],
-   "lbl": "I"
+   "lbl": "L"
   },
   {
    "class": "Tuber",
@@ -642,9 +642,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    10
    ],
-   "lbl": "H"
+   "lbl": "K"
   },
   {
    "class": "Tuber",
@@ -687,9 +687,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    9
    ],
-   "lbl": "G"
+   "lbl": "J"
   },
   {
    "class": "Sailor",
@@ -1030,10 +1030,10 @@
    "area": "Seashore House",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    6
    ],
-   "lbl": "A"
+   "lbl": "G"
   },
   {
    "class": "Tuber",
@@ -1096,10 +1096,10 @@
    "area": "Seashore House",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    7
    ],
-   "lbl": "B"
+   "lbl": "H"
   },
   {
    "class": "Sailor",
@@ -1170,10 +1170,10 @@
    "area": "Seashore House",
    "map": true,
    "mo": [
-    1,
-    2
+    0,
+    8
    ],
-   "lbl": "C"
+   "lbl": "I"
   }
  ],
  "mapCount": 2,

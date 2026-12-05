@@ -204,9 +204,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   },
   {
    "id": "2f-2r-max-elixir",
@@ -215,10 +215,10 @@
    "where": "2F 2R",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   },
   {
    "id": "2f-2r-full-restore",
@@ -227,10 +227,10 @@
    "where": "2F 2R",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "3f-1r-nugget",
@@ -239,10 +239,10 @@
    "where": "3F 1R",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "3f-2r-pp-max",
@@ -251,10 +251,10 @@
    "where": "3F 2R",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "3f-3r-escape-rope",
@@ -263,7 +263,7 @@
    "where": "3F 3R",
    "map": true,
    "mo": [
-    5,
+    0,
     0
    ],
    "lbl": "1"
@@ -275,10 +275,10 @@
    "where": "4F",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   }
  ],
  "gifts": [],
@@ -321,9 +321,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    9
    ],
-   "lbl": "A"
+   "lbl": "J"
   },
   {
    "class": "Team Magma",
@@ -360,7 +360,7 @@
    "area": "2F 1R",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "A"
@@ -402,10 +402,10 @@
    "area": "2F 2R",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    6
    ],
-   "lbl": "A"
+   "lbl": "G"
   },
   {
    "class": "Team Magma",
@@ -445,10 +445,10 @@
    "area": "3F 1R",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    7
    ],
-   "lbl": "A"
+   "lbl": "H"
   },
   {
    "class": "Team Magma",
@@ -485,10 +485,10 @@
    "area": "3F 2R",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    8
    ],
-   "lbl": "A"
+   "lbl": "I"
   },
   {
    "class": "Magma Leader",
@@ -582,10 +582,10 @@
    "area": "4F",
    "map": true,
    "mo": [
-    6,
-    4
+    0,
+    1
    ],
-   "lbl": "E"
+   "lbl": "B"
   },
   {
    "class": "Magma Admin",
@@ -702,10 +702,10 @@
    "area": "4F",
    "map": true,
    "mo": [
-    6,
-    3
+    0,
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Team Magma",
@@ -744,10 +744,10 @@
    "area": "4F",
    "map": true,
    "mo": [
-    6,
-    2
+    0,
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Team Magma",
@@ -786,10 +786,10 @@
    "area": "4F",
    "map": true,
    "mo": [
-    6,
-    1
+    0,
+    4
    ],
-   "lbl": "B"
+   "lbl": "E"
   },
   {
    "class": "Team Magma",
@@ -829,10 +829,10 @@
    "area": "4F",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    5
    ],
-   "lbl": "A"
+   "lbl": "F"
   }
  ],
  "mapCount": 7,

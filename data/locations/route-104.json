@@ -86,9 +86,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    12
    ],
-   "lbl": "11"
+   "lbl": "13"
   },
   {
    "id": "outside-pok-ball",
@@ -98,9 +98,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    3
    ],
-   "lbl": "10"
+   "lbl": "4"
   },
   {
    "id": "outside-x-accuracy",
@@ -126,9 +126,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "5"
+   "lbl": "8"
   },
   {
    "id": "hidden-outside-super-potion",
@@ -138,9 +138,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    8
    ],
-   "lbl": "4"
+   "lbl": "9"
   },
   {
    "id": "hidden-outside-pok-ball",
@@ -200,9 +200,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    10
    ],
-   "lbl": "6"
+   "lbl": "11"
   },
   {
    "id": "item-outside-white-herb",
@@ -212,9 +212,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    5
    ],
-   "lbl": "8"
+   "lbl": "6"
   },
   {
    "id": "item-outside-tm09",
@@ -224,9 +224,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    4
    ],
-   "lbl": "9"
+   "lbl": "5"
   },
   {
    "id": "item-pretty-petal-flower-shop-wailmer-pail",
@@ -235,10 +235,10 @@
    "where": "Pretty Petal Flower Shop",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    9
    ],
-   "lbl": "1"
+   "lbl": "10"
   }
  ],
  "trainers": [
@@ -372,9 +372,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    3
    ],
-   "lbl": "H"
+   "lbl": "D"
   },
   {
    "class": "Lass",
@@ -421,9 +421,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    4
    ],
-   "lbl": "G"
+   "lbl": "E"
   },
   {
    "class": "Twins",
@@ -470,9 +470,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    5
    ],
-   "lbl": "E"
+   "lbl": "F"
   },
   {
    "class": "Fisherman",
@@ -520,9 +520,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    7
    ],
-   "lbl": "D"
+   "lbl": "H"
   },
   {
    "class": "Fisherman",
