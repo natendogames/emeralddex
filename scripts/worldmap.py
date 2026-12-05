@@ -17,10 +17,16 @@ STEP = {'up': (0, -1), 'down': (0, 1), 'left': (-1, 0), 'right': (1, 0)}
 def layout(world, names):
     """Groups of maps joined by connections, each map placed at (x, y). Returns [{name: (x, y)}], biggest first."""
     names = set(names)
-    def links(n):
+    # connections are written on both maps, but not always both ways: join them either way round
+    OPP = {'up': 'down', 'down': 'up', 'left': 'right', 'right': 'left'}
+    adj = collections.defaultdict(list)
+    for n in sorted(names):
         for c in world.maps[n].get('connections') or []:
             d, m2 = c.get('direction'), world.by_const.get(c.get('map'))
-            if d in STEP and m2 in names and world.grid(m2): yield d, int(c.get('offset') or 0), m2
+            if d in STEP and m2 in names and world.grid(n) and world.grid(m2):
+                off = int(c.get('offset') or 0)
+                adj[n].append((d, off, m2)); adj[m2].append((OPP[d], -off, n))
+    links = lambda n: adj[n]
     done, groups = set(), []
     for start in sorted(names):
         if start in done or not world.grid(start): continue
