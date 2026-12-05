@@ -19,10 +19,10 @@
    "where": "B1F",
    "map": true,
    "mo": [
-    1,
-    2
+    0,
+    0
    ],
-   "lbl": "3"
+   "lbl": "1"
   },
   {
    "id": "b1f-master-ball",
@@ -31,10 +31,10 @@
    "where": "B1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "b1f-nugget",
@@ -43,7 +43,7 @@
    "where": "B1F",
    "map": true,
    "mo": [
-    1,
+    0,
     1
    ],
    "lbl": "2"
@@ -55,10 +55,10 @@
    "where": "B2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   }
  ],
  "gifts": [],
@@ -166,10 +166,10 @@
    "area": "B2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   }
  ],
  "mapCount": 3,

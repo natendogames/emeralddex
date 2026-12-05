@@ -114,9 +114,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "6"
+   "lbl": "7"
   },
   {
    "id": "outside-protein",
@@ -126,9 +126,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "4"
+   "lbl": "5"
   },
   {
    "id": "outside-energypowder",
@@ -138,9 +138,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "hidden-outside-carbos",
@@ -150,9 +150,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    5
    ],
-   "lbl": "5"
+   "lbl": "6"
   },
   {
    "id": "hidden-outside-revive",
@@ -162,9 +162,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   }
  ],
  "gifts": [
@@ -176,9 +176,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-fossil-maniac-s-house-tm28",
@@ -187,7 +187,7 @@
    "where": "Fossil Maniac's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"

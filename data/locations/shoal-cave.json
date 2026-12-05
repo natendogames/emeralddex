@@ -284,9 +284,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    8
    ],
-   "lbl": "2"
+   "lbl": "9"
   },
   {
    "id": "low-tide-ice-room-tm07",
@@ -295,10 +295,10 @@
    "where": "Low Tide Ice Room",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    6
    ],
-   "lbl": "2"
+   "lbl": "7"
   },
   {
    "id": "low-tide-ice-room-nevermeltice",
@@ -307,10 +307,10 @@
    "where": "Low Tide Ice Room",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    7
    ],
-   "lbl": "1"
+   "lbl": "8"
   },
   {
    "id": "low-tide-inner-room-rare-candy",
@@ -319,10 +319,10 @@
    "where": "Low Tide Inner Room",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    9
    ],
-   "lbl": "2"
+   "lbl": "10"
   },
   {
    "id": "low-tide-stairs-room-ice-heal",
@@ -331,10 +331,10 @@
    "where": "Low Tide Stairs Room",
    "map": true,
    "mo": [
-    4,
-    1
+    0,
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   }
  ],
  "gifts": [
@@ -357,10 +357,10 @@
    "where": "Low Tide Inner Room",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    10
    ],
-   "lbl": "3"
+   "lbl": "11"
   },
   {
    "id": "item-low-tide-inner-room-shoal-salt",
@@ -369,10 +369,10 @@
    "where": "Low Tide Inner Room",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-low-tide-lower-room-shoal-salt",
@@ -381,10 +381,10 @@
    "where": "Low Tide Lower Room",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-low-tide-lower-room-focus-band",
@@ -393,10 +393,10 @@
    "where": "Low Tide Lower Room",
    "map": true,
    "mo": [
-    3,
-    1
+    0,
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   },
   {
    "id": "item-low-tide-stairs-room-shoal-salt",
@@ -405,10 +405,10 @@
    "where": "Low Tide Stairs Room",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   }
  ],
  "trainers": [],
