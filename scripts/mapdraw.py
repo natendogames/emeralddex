@@ -47,9 +47,12 @@ def enc_tiles(world, name):
     names = {v: k for k, v in world.mb.items()}
     out = []
     raw = _raw_enc(world, name)
+    cls = _classes(world)
     for i, c in enumerate(cells):
         if raw is not None:
-            out.append(str(raw[i]) if raw[i] in (1, 2) else '0')
+            # only tiles you can really stand or swim on, drawn as land or water
+            t = cls(c[0], c[2])
+            out.append('2' if raw[i] == 2 and t in 'wf' else '1' if raw[i] == 1 and t not in '#wf' else '0')
         elif c[2] in world.surfable and c[2] not in world.waterfall: out.append('2')
         elif names.get(c[2], '') in ENC_LAND: out.append('1')
         else: out.append('0')
