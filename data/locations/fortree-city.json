@@ -8,15 +8,6 @@
    "method": "trade",
    "area": "House 1",
    "notes": "Trade: give Volbeat, get Plusle (\"Pluses\") · Trader"
-  },
-  {
-   "dex": 352,
-   "name": "Kecleon",
-   "method": "static",
-   "levels": "30",
-   "area": "Outside",
-   "notes": "Invisible and blocking the way to the Gym until you use the Devon Scope on it (Steven gives it on Route 120).",
-   "after": "route-120"
   }
  ],
  "items": [],
@@ -216,9 +207,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Bird Keeper",
@@ -314,9 +305,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Camper",
@@ -385,9 +376,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "E"
+   "lbl": "D"
   },
   {
    "class": "Bird Keeper",
@@ -456,9 +447,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Bird Keeper",
@@ -500,9 +491,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Leader",
@@ -657,9 +648,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    6
    ],
-   "lbl": "B"
+   "lbl": "G"
   }
  ],
  "mapCount": 5,

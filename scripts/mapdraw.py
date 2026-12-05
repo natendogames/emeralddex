@@ -15,7 +15,7 @@ behaviour, as runs along a row ([x, y, length, kind], kind d dive, m Mach Bike, 
 Tile letters: # blocked (walls, trees, rocks, buildings), . walkable, g tall grass, w water, f waterfall, s sand,
 i ice, l ledge (jump down).
 """
-import collections, json, os
+import collections, heapq, json, os
 
 def _classes(world):
     names = {v: k for k, v in world.mb.items()}
@@ -126,9 +126,20 @@ def _zone_kinds(world):
         elif k == 'MB_BUMPY_SLOPE' or k.endswith('_RAIL'): out[v] = 'r'
     return out
 
-def zones(world, cells, w, h, kinds=None):
+def dive_ok(world, name):
+    """Can you Dive on this map? Only where the game lets you: a map with a dive connection (down to the sea floor), or
+    a script that sets a dive warp. Deep water elsewhere (Aqua Hideout, Marine Cave, Navel Rock, the sea floor itself)
+    is just water."""
+    if 'Underwater' in name: return False  # the sea floor: every tile is deep water, you surface anywhere
+    m = world.maps[name]
+    if any(c.get('direction') == 'dive' for c in m.get('connections') or []): return True
+    try: return 'setdivewarp' in open(world.P('data/maps', name, 'scripts.inc'), encoding='utf-8').read()
+    except OSError: return False
+
+def zones(world, cells, w, h, kinds=None, dive=True):
     """Runs of special tiles along each row: [[x, y, length, kind], ...]."""
     kinds = kinds if kinds is not None else _zone_kinds(world)
+    if not dive: kinds = {b: k for b, k in kinds.items() if k != 'd'}
     out = []
     for y in range(h):
         x = 0
@@ -160,7 +171,7 @@ def place_walk(world, names, place_of):
     order, best = getattr(world, 'order', {}), getattr(world, 'best', {})
     names = [n for n in names if n in world.maps and world.grid(n)]
     tiles = {k: o for k, o in order.items() if k[0] in set(names)}
-    inf = (float('inf'), float('inf'), 1, 0, 0)
+    inf = (float('inf'), float('inf'), 1, 0, 0, 0)
     if not tiles: return lambda n, x, y: inf
     stage = {k: best.get(k, (0,))[0] for k in tiles}
     jumps = getattr(world, 'jump', {})
@@ -229,20 +240,46 @@ def _part_key(world, ent, region, links, place_of, here):
     path, p = [], pick[0] if pick else ent  # a dead end (a house, a tower): it all branches off the way in
     while p != ent: path.append(p); p = prev[p]
     path.append(ent); path.reverse()
-    # for every tile, where along the main route you turn off for it and how far in it is
-    # (and, for a branch through a door or ladder, how far in you step onto each map: you see one floor or house
-    # through before the next)
-    anchor, q = {p: (i, 0, 0) for i, p in enumerate(path)}, collections.deque(path)
-    while q:
-        p = q.popleft()
-        i, d, e = anchor[p]
+    # for every tile, where along the main route you turn off for it and how far in it is. Going through a door or
+    # down a ladder counts as a long way here, so a tile goes with the route tiles on its own map if it can (Mt. Moon
+    # 1F next to a ladder belongs to 1F's stretch of the route, not to wherever that ladder comes out further on).
+    # A branch through a door is taken when you pass the door: everything behind it comes at the step you'd go in,
+    # one map at a time.
+    DOOR = 40
+    best, heap, tick = {}, [], 0
+    for i, p in enumerate(path):
+        best[p] = (0, i, 0, 0, False)
+        heap.append((0, i, tick, p)); tick += 1
+    heapq.heapify(heap)
+    while heap:
+        c, i, _, p = heapq.heappop(heap)
+        if best[p][0] != c or best[p][1] != i: continue
+        _, _, steps, e, crossed = best[p]
         for n2 in links(p):
-            if n2 in region and n2 not in anchor:
-                anchor[n2] = (i, d + 1, d + 1 if n2[0] != p[0] else e); q.append(n2)
+            if n2 not in region: continue
+            cross = n2[0] != p[0]
+            c2 = c + (DOOR if cross else 1)
+            if n2 in best and (best[n2][0], best[n2][1]) <= (c2, i): continue
+            s2 = steps + 1
+            # e: the step you come onto this map at (the whole of one house or floor goes together), or for a tile
+            # on the route's own map, the step you reach it at
+            e2, x2 = (s2, True) if cross else (e, True) if crossed else (s2, False)
+            best[n2] = (c2, i, s2, e2, x2)
+            tick += 1; heapq.heappush(heap, (c2, i, tick, n2))
+    on = set(path)
+    # Outdoors you step into a house as you pass its door; inside a cave or building you see the rest of the floor
+    # before taking a side ladder or stairs (Mt. Moon 1F's trainers before the Rocket down a side ladder): a branch
+    # through a door off an indoor stretch of the route waits until that stretch's end.
+    outdoor = lambda n: world.maps[n].get('map_type') in ('MAP_TYPE_ROUTE', 'MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_OCEAN_ROUTE')
+    run_end = list(range(len(path)))
+    for j in range(len(path) - 2, -1, -1):
+        if path[j + 1][0] == path[j][0]: run_end[j] = run_end[j + 1]
     def key(p):
-        if p not in anchor: return (float('inf'), 1, 0, 0)
-        i, d, e = anchor[p]
-        return (i, 0 if d else 1, e, d)  # a side branch before the main route at the same point
+        if p not in best: return (float('inf'), 1, 0, 0, 0)
+        c, i, steps, e, crossed = best[p]
+        later = crossed and not outdoor(path[i][0])
+        if later: i = run_end[i]
+        return (i, 1 if p in on else 0, int(later), e, steps)  # a side branch before the main route at the same point
     return key
 
 SIDES = {'up': (0, -1), 'down': (0, 1), 'left': (-1, 0), 'right': (1, 0)}
@@ -340,7 +377,7 @@ def write(world, item_pos, locs, out, place_maps, trainer_pos, gift_pos=None, sp
             if l != lid or tid not in tnames or (x, y) in seen: continue
             seen.add((x, y))
             t = tnames[tid]
-            tr = {'id': tid, 'x': x, 'y': y, 'name': f"{t.get('class', '')} {t.get('name', '')}".strip()}
+            tr = {'id': tid, 'x': x, 'y': y, 'name': f"{t.get('class', '')} {t.get('name', '')}".strip(), '_cls': t.get('class')}
             # how far they see and which way they look (sight lines on the map)
             ev = next((e for e in world.maps[name].get('object_events') or [] if e.get('x') == x and e.get('y') == y
                        and e.get('trainer_type', 'TRAINER_TYPE_NONE') not in ('TRAINER_TYPE_NONE', '0')), None)
@@ -352,14 +389,16 @@ def write(world, item_pos, locs, out, place_maps, trainer_pos, gift_pos=None, sp
                     tr['rays'] = sight_rays(world, name, x, y, tr['face'], see)
             trainers.append(tr)
         special = [dict(s) for s in (special_pos or {}).get(name, [])]
-        # a map with nothing to find or fight is left out (Pokémon Centers, Marts, plain houses), except the outdoors
         kinds = wild_kinds(loc, area)
         enc = enc_tiles(world, name, kinds) if kinds else ''
         has_wild = any(not r.startswith('0x') for r in enc.split(',') if r)
-        if not items and not trainers and not gifts and not special and area != 'Outside' and not has_wild: continue
         g = world.grid(name)
         if not g: continue
         w, h, cells = g
+        ground = zones(world, cells, w, h, zk, dive_ok(world, name))
+        # a map with nothing to find or fight is left out (Pokémon Centers, Marts, plain houses), except the outdoors
+        # (and a map with a Dive spot, a bike slope or rails on it)
+        if not items and not trainers and not gifts and not special and not ground and not has_wild and area != 'Outside': continue
         m = world.maps[name]
         spots = {(i['x'], i['y']) for i in items} | {(t['x'], t['y']) for t in trainers} | {(g['x'], g['y']) for g in gifts} | {(s['x'], s['y']) for s in special}
         objs = []
@@ -386,12 +425,24 @@ def write(world, item_pos, locs, out, place_maps, trainer_pos, gift_pos=None, sp
             'items': items, 'trainers': trainers, 'gifts': gifts, 'objects': objs, 'enc': enc,
             'doors': [list(d) for d in sorted({(e['x'], e['y']) for e in m.get('warp_events') or [] if isinstance(e.get('x'), int)})],
             'signs': [list(s) for s in sorted({(e['x'], e['y']) for e in m.get('bg_events') or [] if e.get('type') == 'sign' and isinstance(e.get('x'), int)})],
-            'special': sorted(special, key=lambda s: (bool(s.get('later')), s['y'], s['x'])), 'ground': zones(world, cells, w, h, zk),
+            'special': sorted(special, key=lambda s: (bool(s.get('later')), s['y'], s['x'])), 'ground': ground,
             'exits': exits(world, name, w, h, lambda x, y: cls(cells[y * w + x][0], cells[y * w + x][2]) == '#', place_maps, locs)})
     for lid, ms in files.items():
-        srt = lambda t: (bool(t.get('later')), t['_s'], t['_k'], t['y'], t['x'])
+        # a gym leader waits at the end of their gym: after every gym trainer, on any floor of it
+        gym = lambda mp: mp[:mp.index('_Gym') + 4] if '_Gym' in mp else None
+        for m in ms:
+            for t in m['trainers']:
+                t['_ld'] = 0
+                if t.get('_cls') == 'Leader' and gym(m['map']):
+                    rest = [x['_k'] for m2 in ms if gym(m2['map']) == gym(m['map']) for x in m2['trainers'] if x.get('_cls') != 'Leader' and bool(x.get('later')) == bool(t.get('later'))]
+                    t['_k'], t['_ld'] = max(rest + [t['_k']]), 1
+        srt = lambda t: (bool(t.get('later')), t['_s'], t['_k'], t.get('_ld', 0), t['y'], t['x'])
         trainers = sorted((t for m in ms for t in m['trainers']), key=srt)
-        for i, t in enumerate(trainers): t['o'], t['lbl'] = i, letter(i)
+        # one letter per trainer, even one drawn on two tiles (Gina & Mia, Tate & Liza)
+        n, at = 0, {}
+        for t in trainers:
+            if t['id'] in at: t['o'], t['lbl'] = at[t['id']]; continue
+            t['o'], t['lbl'] = n, letter(n); at[t['id']] = (n, t['lbl']); n += 1
         # items and gift givers share the numbers; everything one person gives you shares that person's number
         got = sorted(((m['map'], t, t in m['gifts']) for m in ms for t in m['items'] + m['gifts']), key=lambda e: srt(e[1]) + (e[2],))
         n, at = 0, {}
@@ -406,7 +457,8 @@ def write(world, item_pos, locs, out, place_maps, trainer_pos, gift_pos=None, sp
             for i, t in enumerate(sorted(m['items'] + m['gifts'] + m['trainers'], key=lambda t: srt(t) + (t in m['trainers'],))): t['w'] = i
             for kind in ('items', 'trainers', 'gifts'):
                 m[kind].sort(key=lambda t: t['o'])
-                for t in m[kind]: del t['_k'], t['_s']
+                for t in m[kind]:
+                    for f in ('_k', '_s', '_ld', '_cls'): t.pop(f, None)
     d = os.path.join(out, 'itemmaps')
     os.makedirs(d, exist_ok=True)
     for f in os.listdir(d):
@@ -435,14 +487,23 @@ def write(world, item_pos, locs, out, place_maps, trainer_pos, gift_pos=None, sp
 
 # ---------- come-back-later areas and the route line ----------
 
+SHORT = (('Rayquaza to calm', 'After Rayquaza'), ('Team Aqua to leave', 'After Team Aqua'), ('the Go-Goggles', 'Go-Goggles'),
+         ('the Devon Scope', 'Devon Scope'), ('the Hall of Fame', 'Hall of Fame'), ('After the Hall of Fame', 'After Hall of Fame'),
+         ('four badges', 'Four badges'))
+
 def _short(need):
-    """A few words for a label on the map: 'Surf (HM03 from ...)' -> 'Surf', 'the Mach Bike (...)' -> 'Mach Bike'."""
+    """A few words for a label on the map: 'Surf (HM03 from ...)' -> 'Surf', 'the Mach Bike (...)' -> 'Mach Bike'.
+    The full reason is always in the tooltip and under the map."""
+    for pre, name in SHORT:
+        if need.startswith(pre): return name
     s = need.strip()
     if s.lower().startswith('the '): s = s[4:]
     for cut in (' (', ': ', '; ', ', '):
         if cut in s: s = s.split(cut)[0]
     s = s[:1].upper() + s[1:]
-    return s if len(s) <= 28 else s[:27].rstrip() + '…'
+    if len(s) > 26:  # cut at a word, never mid-word
+        s = s[:26].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+    return s
 
 def _corners(path):
     """A tile path as the points where it turns (plus its ends)."""
@@ -487,13 +548,13 @@ def overlays(world, out, place_maps, zone_need):
                 for x in range(w):
                     b = best.get((name, x, y))
                     if not b: continue
-                    try: txt = zone_need(lid, b[0], b[1])
-                    except Exception: txt = 'Later in the story'
+                    txt = zone_need(lid, b[0], b[1])  # (an error here is a build error: no quiet fallback)
                     if not txt: continue
-                    if txt not in idx:
-                        if len(needs) >= 52: continue
-                        idx[txt] = len(needs); needs.append([_short(txt), txt])
-                    zt[y * w + x] = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'[idx[txt]]
+                    short, full = txt if isinstance(txt, tuple) else (_short(txt), txt)
+                    if full not in idx:
+                        if len(needs) >= len(ZC): raise ValueError(f'{name}: more than {len(ZC)} different needs on one map')
+                        idx[full] = len(needs); needs.append([short, full])
+                    zt[y * w + x] = ZC[idx[full]]
             m.pop('zones', None); m.pop('route', None)
             if needs:
                 # a label in the middle of each area of three tiles or more (on its tile nearest the middle)
@@ -514,13 +575,15 @@ def overlays(world, out, place_maps, zone_need):
                 m['zones'] = {'t': ''.join(zt), 'n': needs, 'l': labels}
                 nzone += 1
             # --- route line
-            routes = _route(world, name, w, h, cells, cls, zt, order, m)
-            if routes: m['route'] = routes; nroute += 1
+            routes, missed = _route(world, name, w, h, cells, cls, zt, order, m)
+            if missed: m['noroute'] = missed  # things the walk can't reach (a puzzle): no line, the page says so
+            elif routes: m['route'] = routes; nroute += 1
         json.dump(data, open(fp, 'w'), ensure_ascii=False, separators=(',', ':'))
     return nzone, nroute
 
+ZC = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'
 def idx_of(c):
-    return 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'.index(c)
+    return ZC.index(c)
 
 def _trace(p, dist, back):
     """The way from a start (distance 0) to p, one of the shortest, keeping straight where it can (fewer turns to draw)."""
@@ -547,7 +610,7 @@ def _route(world, name, w, h, cells, cls, zt, order, m):
                 yield (x + 2 * dx, y + 2 * dy)  # over a ledge
     stops = [t for k in ('items', 'trainers', 'gifts') for t in m.get(k) or [] if not t.get('later')]
     here = world.stage_of_map(name) or 0
-    out, done = [], set()
+    out, done, covered = [], set(), set()
     for start in sorted(tiles, key=lambda p: order[(name, *p)]):
         if start in done: continue
         dist, prev, q = {start: 0}, {}, collections.deque([start])
@@ -558,16 +621,19 @@ def _route(world, name, w, h, cells, cls, zt, order, m):
         done |= set(dist)
         mine = [t for t in stops if any(p in dist for p in ((t['x'], t['y']), (t['x'] + 1, t['y']), (t['x'] - 1, t['y']), (t['x'], t['y'] + 1), (t['x'], t['y'] - 1)))]
         if len(dist) < 8 and not mine: continue
+        covered |= {(t['x'], t['y'], t['id']) for t in mine}
         # the exit: a door or map edge that leads on (to a place later in the story if there is one, else the one
         # furthest from where you came in), not the doorway you came in by
-        exits = []
+        # an exit is a door, or a whole map edge (the route ends on the edge tile nearest the way in, not at the far end)
+        groups = collections.defaultdict(list)
         for p, e in doors.items():
             dn = world.by_const.get(e.get('dest_map'))
-            if p in dist and dn and dn != name: exits.append((p, dn))
+            if p in dist and dn and dn != name: groups[('door', p, dn)].append(p)
         for c in world.maps[name].get('connections') or []:
             dn = world.by_const.get(c.get('map'))
             side = {'up': lambda p: p[1] == 0, 'down': lambda p: p[1] == h - 1, 'left': lambda p: p[0] == 0, 'right': lambda p: p[0] == w - 1}.get(c.get('direction'))
-            if side and dn: exits += [(p, dn) for p in dist if side(p)]
+            if side and dn: groups[('edge', c.get('direction'), dn)] += [p for p in dist if side(p)]
+        exits = [(min(ps, key=lambda p: (dist[p], p)), k[2]) for k, ps in groups.items() if ps]
         far = [e for e in exits if dist[e[0]] > 6]
         ahead = [e for e in far if (world.stage_of_map(e[1]) or 0) > here]
         pick = max(ahead or far, key=lambda e: dist[e[0]], default=None)
@@ -593,4 +659,7 @@ def _route(world, name, w, h, cells, cls, zt, order, m):
             tree |= set(sp)
             spurs.append(_corners(sp))
         out.append({'main': _corners(path), 'spurs': spurs})
-    return out
+    # first-visit things the walk never reaches (behind switches, gates, tides it can't solve): no line for this map
+    inzone = lambda t: zt[t['y'] * w + t['x']] != '.'
+    missed = sorted({t['id'] for t in stops if (t['x'], t['y'], t['id']) not in covered and not inzone(t)})
+    return out, missed
