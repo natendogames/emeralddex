@@ -16,6 +16,9 @@ DIRS = {'N': (0, -1), 'S': (0, 1), 'E': (1, 0), 'W': (-1, 0)}
 
 
 class World:
+    # maps that load a different layout on a first visit (their on-transition script: `call_if_lt VAR_SKY_PILLAR_STATE, 2`
+    # sets the clean one): Sky Pillar is clean until Rayquaza has been woken
+    FIRST_VISIT_LAYOUT = {f'SkyPillar_{f}': f'LAYOUT_SKY_PILLAR_{f.upper()}_CLEAN' for f in ('1F', '2F', '3F', '4F', '5F', 'Top')}
     def __init__(self, src, game, maps, stage_of_map, abilities, obstacles, gates=(), transports=(), tile_needs=None):
         """
         src: decomp root. game: 'emerald' or 'frlg'.
