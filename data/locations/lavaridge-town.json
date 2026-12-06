@@ -20,9 +20,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   }
  ],
  "gifts": [
@@ -65,9 +65,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   }
  ],
  "trainers": [
@@ -113,9 +113,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Kindler",
@@ -155,9 +155,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Kindler",
@@ -197,9 +197,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Battle Girl",
@@ -239,9 +239,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Kindler",

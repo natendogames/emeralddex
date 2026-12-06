@@ -384,9 +384,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Fisherman",
@@ -531,9 +531,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Rival",

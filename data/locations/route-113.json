@@ -177,9 +177,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    0
    ],
-   "lbl": "C"
+   "lbl": "A"
   },
   {
    "class": "Ninja Boy",
@@ -244,9 +244,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "A"
+   "lbl": "C"
   },
   {
    "class": "Camper",
@@ -662,9 +662,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "I"
+   "lbl": "J"
   },
   {
    "class": "Picnicker",
@@ -728,9 +728,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "J"
+   "lbl": "I"
   }
  ],
  "mapCount": 2,

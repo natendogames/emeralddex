@@ -1006,9 +1006,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    13
    ],
-   "lbl": "M"
+   "lbl": "N"
   },
   {
    "class": "Picnicker",
@@ -1146,9 +1146,9 @@
    "map": true,
    "mo": [
     0,
-    18
+    17
    ],
-   "lbl": "S"
+   "lbl": "R"
   },
   {
    "class": "Ruin Maniac",
@@ -1259,9 +1259,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    12
    ],
-   "lbl": "N"
+   "lbl": "M"
   },
   {
    "class": "Cool Trainer",
@@ -1421,9 +1421,9 @@
    "map": true,
    "mo": [
     0,
-    17
+    18
    ],
-   "lbl": "R"
+   "lbl": "S"
   },
   {
    "class": "Black Belt",

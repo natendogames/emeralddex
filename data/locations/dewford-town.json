@@ -85,9 +85,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-gym-tm08",
@@ -97,9 +97,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "item-hall-tm36",
@@ -209,9 +209,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Black Belt",
@@ -250,9 +250,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    4
    ],
-   "lbl": "C"
+   "lbl": "E"
   },
   {
    "class": "Battle Girl",
@@ -291,9 +291,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    1
    ],
-   "lbl": "D"
+   "lbl": "B"
   },
   {
    "class": "Black Belt",
@@ -332,9 +332,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "E"
+   "lbl": "D"
   },
   {
    "class": "Battle Girl",

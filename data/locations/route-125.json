@@ -127,9 +127,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    6
    ],
-   "lbl": "A"
+   "lbl": "G"
   },
   {
    "class": "Sr. and Jr.",
@@ -262,9 +262,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    5
    ],
-   "lbl": "B"
+   "lbl": "F"
   },
   {
    "class": "Swimmer",
@@ -303,9 +303,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    0
    ],
-   "lbl": "C"
+   "lbl": "A"
   },
   {
    "class": "Swimmer",
@@ -343,9 +343,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    1
    ],
-   "lbl": "D"
+   "lbl": "B"
   },
   {
    "class": "Bird Keeper",
@@ -409,9 +409,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    2
    ],
-   "lbl": "E"
+   "lbl": "C"
   },
   {
    "class": "Swimmer",
@@ -449,9 +449,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    4
    ],
-   "lbl": "G"
+   "lbl": "E"
   },
   {
    "class": "Expert",
@@ -516,9 +516,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    3
    ],
-   "lbl": "F"
+   "lbl": "D"
   }
  ],
  "mapCount": 2,

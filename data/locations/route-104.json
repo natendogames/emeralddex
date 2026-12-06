@@ -126,25 +126,13 @@
    "map": true,
    "mo": [
     0,
-    8
+    6
    ],
-   "lbl": "9"
+   "lbl": "7"
   },
   {
    "id": "hidden-outside-super-potion",
    "name": "Super Potion",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    9
-   ],
-   "lbl": "10"
-  },
-  {
-   "id": "hidden-outside-pok-ball",
-   "name": "Poké Ball",
    "hidden": true,
    "where": "Outside",
    "map": true,
@@ -155,6 +143,18 @@
    "lbl": "8"
   },
   {
+   "id": "hidden-outside-pok-ball",
+   "name": "Poké Ball",
+   "hidden": true,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    5
+   ],
+   "lbl": "6"
+  },
+  {
    "id": "hidden-outside-potion",
    "name": "Potion",
    "hidden": true,
@@ -162,9 +162,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "hidden-outside-antidote",
@@ -186,9 +186,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   }
  ],
  "gifts": [
@@ -212,9 +212,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    9
    ],
-   "lbl": "6"
+   "lbl": "10"
   },
   {
    "id": "item-outside-tm09",
@@ -236,9 +236,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    8
    ],
-   "lbl": "7"
+   "lbl": "9"
   }
  ],
  "trainers": [
@@ -294,9 +294,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Lady",
@@ -546,9 +546,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   }
  ],
  "mapCount": 2,

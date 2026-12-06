@@ -265,9 +265,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Psychic",
@@ -331,9 +331,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Black Belt",
@@ -481,9 +481,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Triathlete",
@@ -554,9 +554,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Black Belt",
@@ -624,9 +624,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    9
    ],
-   "lbl": "E"
+   "lbl": "J"
   },
   {
    "class": "Ninja Boy",
@@ -691,9 +691,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "H"
+   "lbl": "G"
   },
   {
    "class": "Psychic",
@@ -758,9 +758,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "J"
+   "lbl": "I"
   },
   {
    "class": "Battle Girl",
@@ -828,9 +828,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    7
    ],
-   "lbl": "I"
+   "lbl": "H"
   }
  ],
  "mapCount": 1,

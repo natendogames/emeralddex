@@ -687,9 +687,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "F"
+   "lbl": "G"
   },
   {
    "class": "Triathlete",
@@ -762,9 +762,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "G"
+   "lbl": "H"
   },
   {
    "class": "Triathlete",
@@ -804,9 +804,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    5
    ],
-   "lbl": "I"
+   "lbl": "F"
   },
   {
    "class": "Youngster",
@@ -871,9 +871,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    8
    ],
-   "lbl": "H"
+   "lbl": "I"
   },
   {
    "class": "Triathlete",
@@ -912,9 +912,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    11
    ],
-   "lbl": "O"
+   "lbl": "L"
   },
   {
    "class": "Psychic",
@@ -940,9 +940,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    12
    ],
-   "lbl": "P"
+   "lbl": "M"
   },
   {
    "class": "Collector",
@@ -1073,9 +1073,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    13
    ],
-   "lbl": "L"
+   "lbl": "N"
   },
   {
    "class": "Guitarist",
@@ -1277,9 +1277,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    14
    ],
-   "lbl": "M"
+   "lbl": "O"
   },
   {
    "class": "Psychic",
@@ -1305,9 +1305,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    15
    ],
-   "lbl": "N"
+   "lbl": "P"
   },
   {
    "class": "Rival",
@@ -1916,9 +1916,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "D"
+   "lbl": "E"
   },
   {
    "class": "Lass",
@@ -2008,9 +2008,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "E"
+   "lbl": "D"
   },
   {
    "class": "School Kid",
