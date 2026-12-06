@@ -582,9 +582,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Dragon Tamer",
@@ -652,9 +652,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Pokémon Trainer",

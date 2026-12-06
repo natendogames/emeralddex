@@ -204,9 +204,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    4
    ],
-   "lbl": "7"
+   "lbl": "5"
   },
   {
    "id": "2f-2r-max-elixir",
@@ -216,9 +216,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    1
    ],
-   "lbl": "4"
+   "lbl": "2"
   },
   {
    "id": "2f-2r-full-restore",
@@ -228,9 +228,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    0
    ],
-   "lbl": "3"
+   "lbl": "1"
   },
   {
    "id": "3f-1r-nugget",
@@ -240,9 +240,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    2
    ],
-   "lbl": "5"
+   "lbl": "3"
   },
   {
    "id": "3f-2r-pp-max",
@@ -252,9 +252,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    3
    ],
-   "lbl": "6"
+   "lbl": "4"
   },
   {
    "id": "3f-3r-escape-rope",
@@ -264,9 +264,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "4f-max-revive",
@@ -276,9 +276,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   }
  ],
  "gifts": [],
@@ -321,9 +321,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    4
    ],
-   "lbl": "J"
+   "lbl": "E"
   },
   {
    "class": "Team Magma",
@@ -403,9 +403,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    1
    ],
-   "lbl": "G"
+   "lbl": "B"
   },
   {
    "class": "Team Magma",
@@ -446,9 +446,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    2
    ],
-   "lbl": "H"
+   "lbl": "C"
   },
   {
    "class": "Team Magma",
@@ -486,9 +486,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    3
    ],
-   "lbl": "I"
+   "lbl": "D"
   },
   {
    "class": "Magma Leader",
@@ -583,9 +583,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    9
    ],
-   "lbl": "B"
+   "lbl": "J"
   },
   {
    "class": "Magma Admin",
@@ -703,9 +703,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    8
    ],
-   "lbl": "C"
+   "lbl": "I"
   },
   {
    "class": "Team Magma",
@@ -745,9 +745,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    7
    ],
-   "lbl": "D"
+   "lbl": "H"
   },
   {
    "class": "Team Magma",
@@ -787,9 +787,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    6
    ],
-   "lbl": "E"
+   "lbl": "G"
   },
   {
    "class": "Team Magma",

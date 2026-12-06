@@ -2455,9 +2455,9 @@
    "map": true,
    "mo": [
     0,
-    24
+    23
    ],
-   "lbl": "Y"
+   "lbl": "X"
   },
   {
    "class": "Battle Girl",
@@ -2500,9 +2500,9 @@
    "map": true,
    "mo": [
     0,
-    25
+    24
    ],
-   "lbl": "Z"
+   "lbl": "Y"
   },
   {
    "class": "Black Belt",
@@ -2572,9 +2572,9 @@
    "map": true,
    "mo": [
     0,
-    23
+    25
    ],
-   "lbl": "X"
+   "lbl": "Z"
   },
   {
    "class": "Pokémon Ranger",
