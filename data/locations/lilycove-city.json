@@ -82,9 +82,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    0
    ],
-   "lbl": "4"
+   "lbl": "1"
   },
   {
    "id": "hidden-outside-heart-scale",
@@ -94,9 +94,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "hidden-outside-pp-up",
@@ -118,9 +118,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   }
  ],
  "gifts": [
