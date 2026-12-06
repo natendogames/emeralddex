@@ -141,9 +141,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   },
   {
    "id": "item-pok-mon-fan-club-red-scarf",
@@ -153,9 +153,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "item-pok-mon-fan-club-blue-scarf",
@@ -165,9 +165,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "item-pok-mon-fan-club-pink-scarf",
@@ -177,9 +177,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "item-pok-mon-fan-club-green-scarf",
@@ -189,9 +189,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "item-pok-mon-fan-club-yellow-scarf",
@@ -201,9 +201,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "item-pok-mon-fan-club-soothe-bell",
@@ -213,9 +213,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "4"
+   "lbl": "3"
   }
  ],
  "trainers": [

@@ -310,9 +310,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Swimmer",
@@ -352,9 +352,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Swimmer",
@@ -421,9 +421,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Sis and Bro",
@@ -490,9 +490,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Swimmer",
@@ -643,9 +643,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "G"
+   "lbl": "H"
   },
   {
    "class": "Triathlete",
@@ -684,9 +684,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "H"
+   "lbl": "G"
   }
  ],
  "mapCount": 2,
