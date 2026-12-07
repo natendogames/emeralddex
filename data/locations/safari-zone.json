@@ -8,7 +8,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "30%",
-   "area": "North"
+   "area": "North",
+   "step": 25
   },
   {
    "dex": 231,
@@ -16,7 +17,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "30%",
-   "area": "North"
+   "area": "North",
+   "step": 25
   },
   {
    "dex": 44,
@@ -24,7 +26,8 @@
    "method": "grass",
    "levels": "29-31",
    "rate": "15%",
-   "area": "North"
+   "area": "North",
+   "step": 25
   },
   {
    "dex": 177,
@@ -32,7 +35,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "15%",
-   "area": "North"
+   "area": "North",
+   "step": 25
   },
   {
    "dex": 178,
@@ -40,7 +44,8 @@
    "method": "grass",
    "levels": "29-31",
    "rate": "5%",
-   "area": "North"
+   "area": "North",
+   "step": 25
   },
   {
    "dex": 214,
@@ -48,7 +53,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "5%",
-   "area": "North"
+   "area": "North",
+   "step": 25
   },
   {
    "dex": 74,
@@ -56,7 +62,8 @@
    "method": "rock-smash",
    "levels": "5-30",
    "rate": "100%",
-   "area": "North"
+   "area": "North",
+   "step": 25
   },
   {
    "dex": 190,
@@ -66,7 +73,8 @@
    "rate": "30%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 216,
@@ -76,7 +84,8 @@
    "rate": "30%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 165,
@@ -86,7 +95,8 @@
    "rate": "10%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 191,
@@ -96,7 +106,8 @@
    "rate": "10%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 163,
@@ -106,7 +117,8 @@
    "rate": "5%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 204,
@@ -116,7 +128,8 @@
    "rate": "5%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 228,
@@ -126,7 +139,8 @@
    "rate": "5%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 241,
@@ -136,7 +150,8 @@
    "rate": "5%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 213,
@@ -146,7 +161,8 @@
    "rate": "100%",
    "area": "Northeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 43,
@@ -154,7 +170,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "30%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 25
   },
   {
    "dex": 111,
@@ -162,7 +179,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "30%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 25
   },
   {
    "dex": 44,
@@ -170,7 +188,8 @@
    "method": "grass",
    "levels": "29-31",
    "rate": "15%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 25
   },
   {
    "dex": 84,
@@ -178,7 +197,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "15%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 25
   },
   {
    "dex": 85,
@@ -186,7 +206,8 @@
    "method": "grass",
    "levels": "29-31",
    "rate": "5%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 25
   },
   {
    "dex": 127,
@@ -194,7 +215,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "5%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 25
   },
   {
    "dex": 54,
@@ -202,7 +224,8 @@
    "method": "surf",
    "levels": "20-35",
    "rate": "95%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 9
   },
   {
    "dex": 55,
@@ -210,7 +233,8 @@
    "method": "surf",
    "levels": "25-40",
    "rate": "5%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 9
   },
   {
    "dex": 129,
@@ -218,7 +242,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 35
   },
   {
    "dex": 118,
@@ -226,7 +251,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 35
   },
   {
    "dex": 129,
@@ -234,7 +260,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 35
   },
   {
    "dex": 118,
@@ -242,7 +269,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "40%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 35
   },
   {
    "dex": 118,
@@ -250,7 +278,8 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 35
   },
   {
    "dex": 119,
@@ -258,7 +287,8 @@
    "method": "super-rod",
    "levels": "25-40",
    "rate": "20%",
-   "area": "Northwest"
+   "area": "Northwest",
+   "step": 35
   },
   {
    "dex": 43,
@@ -266,7 +296,8 @@
    "method": "grass",
    "levels": "25-27",
    "rate": "40%",
-   "area": "South"
+   "area": "South",
+   "step": 25
   },
   {
    "dex": 203,
@@ -274,7 +305,8 @@
    "method": "grass",
    "levels": "25-27",
    "rate": "20%",
-   "area": "South"
+   "area": "South",
+   "step": 25
   },
   {
    "dex": 84,
@@ -282,7 +314,8 @@
    "method": "grass",
    "levels": "25",
    "rate": "10%",
-   "area": "South"
+   "area": "South",
+   "step": 25
   },
   {
    "dex": 177,
@@ -290,7 +323,8 @@
    "method": "grass",
    "levels": "25",
    "rate": "10%",
-   "area": "South"
+   "area": "South",
+   "step": 25
   },
   {
    "dex": 202,
@@ -298,7 +332,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "10%",
-   "area": "South"
+   "area": "South",
+   "step": 25
   },
   {
    "dex": 25,
@@ -306,7 +341,8 @@
    "method": "grass",
    "levels": "25-27",
    "rate": "5%",
-   "area": "South"
+   "area": "South",
+   "step": 25
   },
   {
    "dex": 44,
@@ -314,7 +350,8 @@
    "method": "grass",
    "levels": "25",
    "rate": "5%",
-   "area": "South"
+   "area": "South",
+   "step": 25
   },
   {
    "dex": 179,
@@ -324,7 +361,8 @@
    "rate": "30%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 191,
@@ -334,7 +372,8 @@
    "rate": "30%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 167,
@@ -344,7 +383,8 @@
    "rate": "10%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 190,
@@ -354,7 +394,8 @@
    "rate": "10%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 163,
@@ -364,7 +405,8 @@
    "rate": "5%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 207,
@@ -374,7 +416,8 @@
    "rate": "5%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 209,
@@ -384,7 +427,8 @@
    "rate": "5%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 234,
@@ -394,7 +438,8 @@
    "rate": "5%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 25
   },
   {
    "dex": 194,
@@ -404,7 +449,8 @@
    "rate": "60%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 9
   },
   {
    "dex": 183,
@@ -414,7 +460,8 @@
    "rate": "39%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 9
   },
   {
    "dex": 195,
@@ -424,7 +471,8 @@
    "rate": "1%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 9
   },
   {
    "dex": 129,
@@ -434,7 +482,8 @@
    "rate": "70%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 118,
@@ -444,7 +493,8 @@
    "rate": "30%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 129,
@@ -454,7 +504,8 @@
    "rate": "60%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 118,
@@ -464,7 +515,8 @@
    "rate": "20%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 223,
@@ -474,7 +526,8 @@
    "rate": "20%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 223,
@@ -484,7 +537,8 @@
    "rate": "59%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 118,
@@ -494,7 +548,8 @@
    "rate": "40%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 224,
@@ -504,7 +559,8 @@
    "rate": "1%",
    "area": "Southeast",
    "after": "pokemon-league",
-   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame."
+   "notes": "Safari Zone expansion: opens after you enter the Hall of Fame.",
+   "step": 35
   },
   {
    "dex": 43,
@@ -512,7 +568,8 @@
    "method": "grass",
    "levels": "25-27",
    "rate": "40%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 25
   },
   {
    "dex": 203,
@@ -520,7 +577,8 @@
    "method": "grass",
    "levels": "25-27",
    "rate": "20%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 25
   },
   {
    "dex": 84,
@@ -528,7 +586,8 @@
    "method": "grass",
    "levels": "27",
    "rate": "10%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 25
   },
   {
    "dex": 177,
@@ -536,7 +595,8 @@
    "method": "grass",
    "levels": "25",
    "rate": "10%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 25
   },
   {
    "dex": 202,
@@ -544,7 +604,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "10%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 25
   },
   {
    "dex": 25,
@@ -552,7 +613,8 @@
    "method": "grass",
    "levels": "25-27",
    "rate": "5%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 25
   },
   {
    "dex": 44,
@@ -560,7 +622,8 @@
    "method": "grass",
    "levels": "25",
    "rate": "5%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 25
   },
   {
    "dex": 54,
@@ -568,7 +631,8 @@
    "method": "surf",
    "levels": "20-35",
    "rate": "100%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 9
   },
   {
    "dex": 129,
@@ -576,7 +640,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 35
   },
   {
    "dex": 118,
@@ -584,7 +649,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 35
   },
   {
    "dex": 129,
@@ -592,7 +658,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 35
   },
   {
    "dex": 118,
@@ -600,7 +667,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "40%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 35
   },
   {
    "dex": 118,
@@ -608,7 +676,8 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 35
   },
   {
    "dex": 119,
@@ -616,7 +685,8 @@
    "method": "super-rod",
    "levels": "25-40",
    "rate": "20%",
-   "area": "Southwest"
+   "area": "Southwest",
+   "step": 35
   }
  ],
  "items": [

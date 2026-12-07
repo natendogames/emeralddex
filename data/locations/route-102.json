@@ -7,98 +7,112 @@
    "name": "Poochyena",
    "method": "grass",
    "levels": "3-4",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 20
   },
   {
    "dex": 265,
    "name": "Wurmple",
    "method": "grass",
    "levels": "3-4",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 20
   },
   {
    "dex": 270,
    "name": "Lotad",
    "method": "grass",
    "levels": "3-4",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 263,
    "name": "Zigzagoon",
    "method": "grass",
    "levels": "3-4",
-   "rate": "15%"
+   "rate": "15%",
+   "step": 20
   },
   {
    "dex": 280,
    "name": "Ralts",
    "method": "grass",
    "levels": "4",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 273,
    "name": "Seedot",
    "method": "grass",
    "levels": "3",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 20
   },
   {
    "dex": 183,
    "name": "Marill",
    "method": "surf",
    "levels": "5-35",
-   "rate": "99%"
+   "rate": "99%",
+   "step": 4
   },
   {
    "dex": 118,
    "name": "Goldeen",
    "method": "surf",
    "levels": "20-30",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 4
   },
   {
    "dex": 129,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 118,
    "name": "Goldeen",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 129,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 118,
    "name": "Goldeen",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 341,
    "name": "Corphish",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 341,
    "name": "Corphish",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 30
   }
  ],
  "items": [

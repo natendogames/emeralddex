@@ -8,7 +8,8 @@
    "method": "grass",
    "levels": "30-34",
    "rate": "60%",
-   "area": "1F"
+   "area": "1F",
+   "step": 4
   },
   {
    "dex": 302,
@@ -16,7 +17,8 @@
    "method": "grass",
    "levels": "30-34",
    "rate": "30%",
-   "area": "1F"
+   "area": "1F",
+   "step": 4
   },
   {
    "dex": 42,
@@ -24,7 +26,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "1F"
+   "area": "1F",
+   "step": 4
   },
   {
    "dex": 41,
@@ -32,7 +35,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Entrance"
+   "area": "Entrance",
+   "step": 4
   },
   {
    "dex": 42,
@@ -40,7 +44,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Entrance"
+   "area": "Entrance",
+   "step": 4
   }
  ],
  "items": [],

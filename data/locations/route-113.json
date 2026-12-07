@@ -7,21 +7,24 @@
    "name": "Spinda",
    "method": "grass",
    "levels": "14-16",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 20
   },
   {
    "dex": 218,
    "name": "Slugma",
    "method": "grass",
    "levels": "14-16",
-   "rate": "25%"
+   "rate": "25%",
+   "step": 20
   },
   {
    "dex": 227,
    "name": "Skarmory",
    "method": "grass",
    "levels": "16",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   }
  ],
  "items": [

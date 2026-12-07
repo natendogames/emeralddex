@@ -7,42 +7,48 @@
    "name": "Poochyena",
    "method": "grass",
    "levels": "6-8",
-   "rate": "28%"
+   "rate": "28%",
+   "step": 20
   },
   {
    "dex": 276,
    "name": "Taillow",
    "method": "grass",
    "levels": "6-8",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 290,
    "name": "Nincada",
    "method": "grass",
    "levels": "6-7",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 293,
    "name": "Whismur",
    "method": "grass",
    "levels": "6",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 63,
    "name": "Abra",
    "method": "grass",
    "levels": "7",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 300,
    "name": "Skitty",
    "method": "grass",
    "levels": "7-8",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 20
   }
  ],
  "items": [

@@ -7,14 +7,16 @@
    "name": "Numel",
    "method": "grass",
    "levels": "14-16",
-   "rate": "75%"
+   "rate": "75%",
+   "step": 20
   },
   {
    "dex": 183,
    "name": "Marill",
    "method": "grass",
    "levels": "14-16",
-   "rate": "25%"
+   "rate": "25%",
+   "step": 20
   }
  ],
  "items": [
