@@ -7,112 +7,128 @@
    "name": "Zigzagoon",
    "method": "grass",
    "levels": "24-26",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 20
   },
   {
    "dex": 309,
    "name": "Electrike",
    "method": "grass",
    "levels": "24-26",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 20
   },
   {
    "dex": 278,
    "name": "Wingull",
    "method": "grass",
    "levels": "25-27",
-   "rate": "19%"
+   "rate": "19%",
+   "step": 20
   },
   {
    "dex": 264,
    "name": "Linoone",
    "method": "grass",
    "levels": "26",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 310,
    "name": "Manectric",
    "method": "grass",
    "levels": "26",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 352,
    "name": "Kecleon",
    "method": "grass",
    "levels": "25",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 20
   },
   {
    "dex": 72,
    "name": "Tentacool",
    "method": "surf",
    "levels": "5-35",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 278,
    "name": "Wingull",
    "method": "surf",
    "levels": "10-30",
-   "rate": "35%"
+   "rate": "35%",
+   "step": 4
   },
   {
    "dex": 279,
    "name": "Pelipper",
    "method": "surf",
    "levels": "25-30",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 4
   },
   {
    "dex": 129,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 72,
    "name": "Tentacool",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 129,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 72,
    "name": "Tentacool",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 318,
    "name": "Carvanha",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 318,
    "name": "Carvanha",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 319,
    "name": "Sharpedo",
    "method": "super-rod",
    "levels": "30-35",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 30
   }
  ],
  "items": [

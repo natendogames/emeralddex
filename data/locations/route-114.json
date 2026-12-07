@@ -7,98 +7,112 @@
    "name": "Swablu",
    "method": "grass",
    "levels": "15-17",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 20
   },
   {
    "dex": 270,
    "name": "Lotad",
    "method": "grass",
    "levels": "15-16",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 20
   },
   {
    "dex": 271,
    "name": "Lombre",
    "method": "grass",
    "levels": "16-18",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 336,
    "name": "Seviper",
    "method": "grass",
    "levels": "15-17",
-   "rate": "9%"
+   "rate": "9%",
+   "step": 20
   },
   {
    "dex": 274,
    "name": "Nuzleaf",
    "method": "grass",
    "levels": "15",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 20
   },
   {
    "dex": 183,
    "name": "Marill",
    "method": "surf",
    "levels": "5-35",
-   "rate": "99%"
+   "rate": "99%",
+   "step": 4
   },
   {
    "dex": 118,
    "name": "Goldeen",
    "method": "surf",
    "levels": "20-30",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 4
   },
   {
    "dex": 129,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 118,
    "name": "Goldeen",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 129,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 118,
    "name": "Goldeen",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 339,
    "name": "Barboach",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 339,
    "name": "Barboach",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 30
   },
   {
    "dex": 74,
    "name": "Geodude",
    "method": "rock-smash",
    "levels": "5-20",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 20
   }
  ],
  "items": [

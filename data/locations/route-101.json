@@ -7,21 +7,24 @@
    "name": "Poochyena",
    "method": "grass",
    "levels": "2-3",
-   "rate": "45%"
+   "rate": "45%",
+   "step": 20
   },
   {
    "dex": 265,
    "name": "Wurmple",
    "method": "grass",
    "levels": "2-3",
-   "rate": "45%"
+   "rate": "45%",
+   "step": 20
   },
   {
    "dex": 263,
    "name": "Zigzagoon",
    "method": "grass",
    "levels": "2-3",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 252,

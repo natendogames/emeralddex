@@ -8,7 +8,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "100%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 353,
@@ -16,7 +17,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "100%",
-   "area": "2F"
+   "area": "2F",
+   "step": 10
   },
   {
    "dex": 353,
@@ -24,7 +26,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "100%",
-   "area": "3F"
+   "area": "3F",
+   "step": 10
   },
   {
    "dex": 353,
@@ -32,7 +35,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "90%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 355,
@@ -40,7 +44,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "10%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 353,
@@ -48,7 +53,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "90%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 355,
@@ -56,7 +62,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "10%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 353,
@@ -64,7 +71,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "90%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 355,
@@ -72,7 +80,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "10%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 353,
@@ -80,7 +89,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "60%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 37,
@@ -88,7 +98,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "30%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 278,
@@ -96,7 +107,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "10%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 353,
@@ -104,7 +116,8 @@
    "method": "grass",
    "levels": "24-30",
    "rate": "85%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 355,
@@ -112,7 +125,8 @@
    "method": "grass",
    "levels": "26-30",
    "rate": "13%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 358,
@@ -120,7 +134,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "2%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   }
  ],
  "items": [

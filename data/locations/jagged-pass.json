@@ -7,21 +7,24 @@
    "name": "Numel",
    "method": "grass",
    "levels": "20-22",
-   "rate": "55%"
+   "rate": "55%",
+   "step": 20
   },
   {
    "dex": 66,
    "name": "Machop",
    "method": "grass",
    "levels": "20-22",
-   "rate": "25%"
+   "rate": "25%",
+   "step": 20
   },
   {
    "dex": 325,
    "name": "Spoink",
    "method": "grass",
    "levels": "20-22",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   }
  ],
  "items": [

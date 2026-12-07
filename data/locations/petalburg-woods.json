@@ -7,49 +7,56 @@
    "name": "Poochyena",
    "method": "grass",
    "levels": "5-6",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 20
   },
   {
    "dex": 265,
    "name": "Wurmple",
    "method": "grass",
    "levels": "5-6",
-   "rate": "25%"
+   "rate": "25%",
+   "step": 20
   },
   {
    "dex": 285,
    "name": "Shroomish",
    "method": "grass",
    "levels": "5-6",
-   "rate": "15%"
+   "rate": "15%",
+   "step": 20
   },
   {
    "dex": 266,
    "name": "Silcoon",
    "method": "grass",
    "levels": "5",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 268,
    "name": "Cascoon",
    "method": "grass",
    "levels": "5",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 276,
    "name": "Taillow",
    "method": "grass",
    "levels": "5-6",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 287,
    "name": "Slakoth",
    "method": "grass",
    "levels": "5-6",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   }
  ],
  "items": [
