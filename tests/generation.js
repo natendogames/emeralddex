@@ -38,7 +38,7 @@ const KANTO_OK = [/A peculiar box made by Silph Co\./];
   for (const [n, name] of Object.entries(expectH)) if (hoenn[n - 1]?.name !== name) fail(`Hoenn #${n} is ${hoenn[n - 1]?.name}, expected ${name}`);
   for (const name of ['Bulbasaur', 'Charmander', 'Squirtle', 'Mewtwo', 'Chikorita']) if (dex.find(p => p.name === name).hoenn) fail(`${name} is marked as a Hoenn dex Pokémon`);
 
-  const app = await loadApp(['features.js', 'tools.js', 'trackers.js', 'modes.js']);
+  const app = await loadApp(['game-config.js', 'features.js', 'shared/tools.js', 'trackers.js', 'shared/modes.js']);
   const CHOICES = app.get('CHOICES');
   const opts = id => CHOICES.find(c => c.id === id).options.map(o => o.key).join(',');
   if (opts('starter') !== 'Treecko,Torchic,Mudkip') fail(`starter options are ${opts('starter')}`);
@@ -79,7 +79,7 @@ const KANTO_OK = [/A peculiar box made by Silph Co\./];
   const dataFiles = ['data/walkthrough.json', 'data/extras.json', 'data/items.json', 'data/trainers.json', 'data/tms.json', 'data/team-plan.json', 'data/locations.json']
     .concat(J('data/locations.json').locations.map(l => 'data/' + l.file));
   for (const f of dataFiles) scan(f, fs.readFileSync(path.join(ROOT, f), 'utf8'));
-  for (const f of ['app.js', 'features.js', 'tools.js', 'trackers.js', 'modes.js', 'map.js', 'shared/catchplan.js', 'game-config.js', 'saveimport.js', 'index.html', 'manifest.webmanifest']) {
+  for (const f of ['app.js', 'features.js', 'shared/tools.js', 'trackers.js', 'shared/modes.js', 'shared/map.js', 'shared/catchplan.js', 'game-config.js', 'shared/saveimport.js', 'index.html', 'manifest.webmanifest']) {
     // drop trailing // comments too, so notes about the sister app don't count
     scan(f, fs.readFileSync(path.join(ROOT, f), 'utf8').split('\n').map(l => l.replace(/\s\/\/ .*$/, '')).join('\n'));
   }
