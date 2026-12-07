@@ -118,7 +118,7 @@
    "later": true,
    "need": "After Magma Hideout",
    "after": "magma-hideout",
-   "stage": 48,
+   "stage": 51,
    "map": true,
    "mo": [
     0,
@@ -134,7 +134,7 @@
    "later": true,
    "need": "After Magma Hideout",
    "after": "magma-hideout",
-   "stage": 48,
+   "stage": 51,
    "map": true,
    "mo": [
     0,

@@ -1,0 +1,307 @@
+{
+ "id": "route-112-south",
+ "name": "Route 112 (south)",
+ "encounters": [
+  {
+   "dex": 322,
+   "name": "Numel",
+   "method": "grass",
+   "levels": "14-16",
+   "rate": "75%",
+   "step": 20
+  },
+  {
+   "dex": 183,
+   "name": "Marill",
+   "method": "grass",
+   "levels": "14-16",
+   "rate": "25%",
+   "step": 20
+  }
+ ],
+ "items": [
+  {
+   "id": "outside-nugget",
+   "name": "Nugget",
+   "hidden": false,
+   "where": "Outside",
+   "later": true,
+   "need": "Come in from Jagged Pass",
+   "after": "jagged-pass",
+   "stage": 31,
+   "map": true,
+   "mo": [
+    0,
+    0
+   ],
+   "lbl": "1"
+  }
+ ],
+ "gifts": [],
+ "trainers": [
+  {
+   "class": "Camper",
+   "name": "Larry",
+   "prize": 288,
+   "party": [
+    {
+     "dex": 274,
+     "name": "Nuzleaf",
+     "level": 18,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Pound",
+       "type": "Normal",
+       "power": 40
+      },
+      {
+       "name": "Harden",
+       "type": "Normal"
+      },
+      {
+       "name": "Growth",
+       "type": "Normal"
+      },
+      {
+       "name": "Nature Power",
+       "type": "Normal"
+      }
+     ]
+    }
+   ],
+   "id": "larry",
+   "map": true,
+   "mo": [
+    0,
+    0
+   ],
+   "lbl": "A"
+  },
+  {
+   "class": "Picnicker",
+   "name": "Carol",
+   "prize": 272,
+   "party": [
+    {
+     "dex": 276,
+     "name": "Taillow",
+     "level": 17,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Growl",
+       "type": "Normal"
+      },
+      {
+       "name": "Focus Energy",
+       "type": "Normal"
+      },
+      {
+       "name": "Quick Attack",
+       "type": "Normal",
+       "power": 40
+      },
+      {
+       "name": "Wing Attack",
+       "type": "Flying",
+       "power": 60
+      }
+     ]
+    },
+    {
+     "dex": 271,
+     "name": "Lombre",
+     "level": 17,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Astonish",
+       "type": "Ghost",
+       "power": 30
+      },
+      {
+       "name": "Growl",
+       "type": "Normal"
+      },
+      {
+       "name": "Absorb",
+       "type": "Grass",
+       "power": 20
+      },
+      {
+       "name": "Nature Power",
+       "type": "Normal"
+      }
+     ]
+    }
+   ],
+   "id": "carol",
+   "map": true,
+   "mo": [
+    0,
+    1
+   ],
+   "lbl": "B"
+  },
+  {
+   "class": "Hiker",
+   "name": "Trent",
+   "prize": 640,
+   "party": [
+    {
+     "dex": 74,
+     "name": "Geodude",
+     "level": 16,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Defense Curl",
+       "type": "Normal"
+      },
+      {
+       "name": "Mud Sport",
+       "type": "Ground"
+      },
+      {
+       "name": "Rock Throw",
+       "type": "Rock",
+       "power": 50
+      },
+      {
+       "name": "Magnitude",
+       "type": "Ground",
+       "power": 1
+      }
+     ]
+    },
+    {
+     "dex": 74,
+     "name": "Geodude",
+     "level": 17,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Defense Curl",
+       "type": "Normal"
+      },
+      {
+       "name": "Mud Sport",
+       "type": "Ground"
+      },
+      {
+       "name": "Rock Throw",
+       "type": "Rock",
+       "power": 50
+      },
+      {
+       "name": "Magnitude",
+       "type": "Ground",
+       "power": 1
+      }
+     ]
+    },
+    {
+     "dex": 74,
+     "name": "Geodude",
+     "level": 16,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Defense Curl",
+       "type": "Normal"
+      },
+      {
+       "name": "Mud Sport",
+       "type": "Ground"
+      },
+      {
+       "name": "Rock Throw",
+       "type": "Rock",
+       "power": 50
+      },
+      {
+       "name": "Magnitude",
+       "type": "Ground",
+       "power": 1
+      }
+     ]
+    }
+   ],
+   "id": "trent",
+   "map": true,
+   "mo": [
+    0,
+    2
+   ],
+   "lbl": "C"
+  },
+  {
+   "class": "Hiker",
+   "name": "Brice",
+   "prize": 680,
+   "party": [
+    {
+     "dex": 322,
+     "name": "Numel",
+     "level": 17,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Growl",
+       "type": "Normal"
+      },
+      {
+       "name": "Tackle",
+       "type": "Normal",
+       "power": 35
+      },
+      {
+       "name": "Ember",
+       "type": "Fire",
+       "power": 40
+      }
+     ]
+    },
+    {
+     "dex": 66,
+     "name": "Machop",
+     "level": 17,
+     "iv": 0,
+     "moves": [
+      {
+       "name": "Low Kick",
+       "type": "Fighting",
+       "power": 1
+      },
+      {
+       "name": "Leer",
+       "type": "Normal"
+      },
+      {
+       "name": "Focus Energy",
+       "type": "Normal"
+      },
+      {
+       "name": "Karate Chop",
+       "type": "Fighting",
+       "power": 50
+      }
+     ]
+    }
+   ],
+   "id": "brice",
+   "map": true,
+   "mo": [
+    0,
+    3
+   ],
+   "lbl": "D"
+  }
+ ],
+ "mapCount": 1,
+ "verified": true,
+ "sources": [
+  "https://github.com/pret/pokeemerald"
+ ]
+}

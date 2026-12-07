@@ -1,0 +1,46 @@
+{
+ "id": "route-116-east",
+ "name": "Route 116 (east)",
+ "encounters": [],
+ "items": [
+  {
+   "id": "outside-hp-up",
+   "name": "HP Up",
+   "hidden": false,
+   "where": "Outside",
+   "later": true,
+   "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
+   "after": "mauville-city",
+   "stage": 18.5,
+   "map": true,
+   "mo": [
+    0,
+    1
+   ],
+   "lbl": "2"
+  },
+  {
+   "id": "hidden-outside-blackglasses",
+   "name": "BlackGlasses",
+   "hidden": true,
+   "where": "Outside",
+   "later": true,
+   "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
+   "after": "mauville-city",
+   "stage": 18.5,
+   "map": true,
+   "mo": [
+    0,
+    0
+   ],
+   "lbl": "1"
+  }
+ ],
+ "gifts": [],
+ "trainers": [],
+ "mapCount": 1,
+ "verified": true,
+ "sources": [
+  "https://github.com/pret/pokeemerald"
+ ]
+}

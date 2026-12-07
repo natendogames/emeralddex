@@ -32,7 +32,7 @@
     "how": "gift",
     "where": "Wally's House",
     "from": "Wally's father (after you beat Norman)",
-    "stage": 29.5,
+    "stage": 32.5,
     "need": "After you beat Norman (Wally's father thanks you for Wally)"
    }
   ]
@@ -46,7 +46,7 @@
     "how": "gift",
     "where": "Outside",
     "from": "Wanda's boyfriend (once the tunnel is open)",
-    "stage": 16.5,
+    "stage": 18.5,
     "need": "Rock Smash, to break the rock in the tunnel so Wanda and her boyfriend meet"
    }
   ]
@@ -84,7 +84,7 @@
     "how": "gift",
     "where": "Outside",
     "from": "Wallace",
-    "stage": 64,
+    "stage": 67,
     "need": "After Sky Pillar"
    }
   ]
@@ -109,7 +109,7 @@
     "loc": "route-115",
     "how": "found",
     "where": "Outside",
-    "stage": 29.5,
+    "stage": 32.5,
     "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)"
    }
   ]
@@ -122,7 +122,7 @@
     "loc": "meteor-falls",
     "how": "found",
     "where": "B1F 2R",
-    "stage": 64.5,
+    "stage": 67.5,
     "need": "Waterfall (HM07 from Wallace, used with the Rain Badge from Juan)"
    }
   ]
@@ -136,7 +136,7 @@
     "how": "gift",
     "where": "Gym 1F",
     "from": "Juan (after winning)",
-    "stage": 64.5,
+    "stage": 67.5,
     "need": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then"
    }
   ]
@@ -173,7 +173,7 @@
     "loc": "fiery-path",
     "how": "found",
     "where": "Outside",
-    "stage": 29.5,
+    "stage": 32.5,
     "need": "Strength (HM04 from Rusturf Tunnel, used with the Heat Badge)"
    }
   ]
@@ -206,7 +206,7 @@
   "reusable": false,
   "sources": [
    {
-    "loc": "route-104",
+    "loc": "route-104-north",
     "how": "gift",
     "where": "Outside",
     "from": "Boy 2"
@@ -327,7 +327,7 @@
     "loc": "abandoned-ship",
     "how": "found",
     "where": "Hidden Floor Rooms",
-    "stage": 51.5,
+    "stage": 54.5,
     "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)"
    }
   ]
@@ -387,7 +387,7 @@
     "loc": "meteor-falls",
     "how": "found",
     "where": "1F 1R",
-    "stage": 64.5,
+    "stage": 67.5,
     "need": "Waterfall (HM07 from Wallace, used with the Rain Badge from Juan)"
    }
   ]
@@ -401,7 +401,7 @@
     "how": "gift",
     "where": "Outside",
     "from": "Wattson (after you fix New Mauville)",
-    "stage": 29,
+    "stage": 32,
     "need": "After Lavaridge Town"
    },
    {
@@ -444,7 +444,7 @@
     "how": "gift",
     "where": "Cozmo's House",
     "from": "Professor Cozmo (return the Meteorite)",
-    "stage": 27,
+    "stage": 30,
     "need": "After Mt. Chimney"
    },
    {
@@ -504,7 +504,7 @@
     "how": "gift",
     "where": "House 1",
     "from": "Black Belt",
-    "stage": 64.5,
+    "stage": 67.5,
     "need": "Rayquaza to calm Groudon and Kyogre: the houses stay locked until then"
    }
   ]
@@ -571,7 +571,7 @@
     "how": "gift",
     "where": "Hall",
     "from": "Man",
-    "stage": 29,
+    "stage": 32,
     "need": "After Lavaridge Town"
    }
   ]
@@ -584,7 +584,7 @@
     "loc": "route-111",
     "how": "found",
     "where": "Outside",
-    "stage": 29.5,
+    "stage": 32.5,
     "need": "the Go-Goggles from your rival in Lavaridge Town"
    }
   ]
@@ -622,7 +622,7 @@
     "how": "gift",
     "where": "Gym",
     "from": "Winona (after winning)",
-    "stage": 40,
+    "stage": 43,
     "need": "the Devon Scope (from Steven on the Route 120 bridge) to reveal the hidden Kecleon"
    }
   ]
@@ -648,7 +648,7 @@
     "how": "gift",
     "where": "Gym",
     "from": "Norman (after winning)",
-    "stage": 29,
+    "stage": 32,
     "need": "four badges: your father won't battle you before then"
    }
   ]

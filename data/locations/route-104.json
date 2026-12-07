@@ -1,6 +1,6 @@
 {
  "id": "route-104",
- "name": "Route 104",
+ "name": "Route 104 (south)",
  "encounters": [
   {
    "dex": 261,
@@ -85,22 +85,6 @@
  ],
  "items": [
   {
-   "id": "outside-pp-up",
-   "name": "PP Up",
-   "hidden": false,
-   "where": "Outside",
-   "later": true,
-   "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
-   "after": "lavaridge-town",
-   "stage": 29.5,
-   "map": true,
-   "mo": [
-    0,
-    12
-   ],
-   "lbl": "13"
-  },
-  {
    "id": "outside-pok-ball",
    "name": "Poké Ball",
    "hidden": false,
@@ -111,58 +95,6 @@
     3
    ],
    "lbl": "4"
-  },
-  {
-   "id": "outside-x-accuracy",
-   "name": "X Accuracy",
-   "hidden": false,
-   "where": "Outside",
-   "later": true,
-   "need": "Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)",
-   "after": "rustboro-city",
-   "stage": 8.5,
-   "map": true,
-   "mo": [
-    0,
-    11
-   ],
-   "lbl": "12"
-  },
-  {
-   "id": "outside-potion",
-   "name": "Potion",
-   "hidden": false,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    6
-   ],
-   "lbl": "7"
-  },
-  {
-   "id": "hidden-outside-super-potion",
-   "name": "Super Potion",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    7
-   ],
-   "lbl": "8"
-  },
-  {
-   "id": "hidden-outside-pok-ball",
-   "name": "Poké Ball",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    5
-   ],
-   "lbl": "6"
   },
   {
    "id": "hidden-outside-potion",
@@ -201,56 +133,7 @@
    "lbl": "2"
   }
  ],
- "gifts": [
-  {
-   "id": "item-outside-chesto-berry",
-   "name": "Chesto Berry",
-   "from": "Woman",
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    10
-   ],
-   "lbl": "11"
-  },
-  {
-   "id": "item-outside-white-herb",
-   "name": "White Herb",
-   "from": "Florist",
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    9
-   ],
-   "lbl": "10"
-  },
-  {
-   "id": "item-outside-tm09",
-   "name": "TM09",
-   "from": "Boy 2",
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    4
-   ],
-   "lbl": "5"
-  },
-  {
-   "id": "item-pretty-petal-flower-shop-wailmer-pail",
-   "name": "Wailmer Pail",
-   "from": "Flower shop owner",
-   "where": "Pretty Petal Flower Shop",
-   "map": true,
-   "mo": [
-    0,
-    8
-   ],
-   "lbl": "9"
-  }
- ],
+ "gifts": [],
  "trainers": [
   {
    "class": "Youngster",
@@ -348,193 +231,6 @@
    "lbl": "C"
   },
   {
-   "class": "Rich Boy",
-   "name": "Winston",
-   "prize": 1400,
-   "party": [
-    {
-     "dex": 263,
-     "name": "Zigzagoon",
-     "level": 7,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Tackle",
-       "type": "Normal",
-       "power": 35
-      },
-      {
-       "name": "Growl",
-       "type": "Normal"
-      },
-      {
-       "name": "Tail Whip",
-       "type": "Normal"
-      }
-     ],
-     "item": "Nugget"
-    }
-   ],
-   "uses": [
-    "Full Restore"
-   ],
-   "id": "winston",
-   "map": true,
-   "mo": [
-    0,
-    3
-   ],
-   "lbl": "D"
-  },
-  {
-   "class": "Lass",
-   "name": "Haley",
-   "prize": 96,
-   "party": [
-    {
-     "dex": 270,
-     "name": "Lotad",
-     "level": 6,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Astonish",
-       "type": "Ghost",
-       "power": 30
-      },
-      {
-       "name": "Growl",
-       "type": "Normal"
-      }
-     ]
-    },
-    {
-     "dex": 285,
-     "name": "Shroomish",
-     "level": 6,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Absorb",
-       "type": "Grass",
-       "power": 20
-      },
-      {
-       "name": "Tackle",
-       "type": "Normal",
-       "power": 35
-      }
-     ]
-    }
-   ],
-   "id": "haley",
-   "map": true,
-   "mo": [
-    0,
-    4
-   ],
-   "lbl": "E"
-  },
-  {
-   "class": "Twins",
-   "name": "Gina & Mia",
-   "prize": 144,
-   "party": [
-    {
-     "dex": 273,
-     "name": "Seedot",
-     "level": 6,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Bide",
-       "type": "Normal",
-       "power": 1
-      },
-      {
-       "name": "Harden",
-       "type": "Normal"
-      }
-     ]
-    },
-    {
-     "dex": 270,
-     "name": "Lotad",
-     "level": 6,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Astonish",
-       "type": "Ghost",
-       "power": 30
-      },
-      {
-       "name": "Growl",
-       "type": "Normal"
-      }
-     ]
-    }
-   ],
-   "double": true,
-   "id": "gina-and-mia",
-   "map": true,
-   "mo": [
-    0,
-    5
-   ],
-   "lbl": "F"
-  },
-  {
-   "class": "Fisherman",
-   "name": "Ivan",
-   "prize": 280,
-   "party": [
-    {
-     "dex": 129,
-     "name": "Magikarp",
-     "level": 5,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Splash",
-       "type": "Normal"
-      }
-     ]
-    },
-    {
-     "dex": 129,
-     "name": "Magikarp",
-     "level": 6,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Splash",
-       "type": "Normal"
-      }
-     ]
-    },
-    {
-     "dex": 129,
-     "name": "Magikarp",
-     "level": 7,
-     "iv": 0,
-     "moves": [
-      {
-       "name": "Splash",
-       "type": "Normal"
-      }
-     ]
-    }
-   ],
-   "id": "ivan",
-   "map": true,
-   "mo": [
-    0,
-    6
-   ],
-   "lbl": "G"
-  },
-  {
    "class": "Fisherman",
    "name": "Darian",
    "prize": 360,
@@ -561,7 +257,7 @@
    "lbl": "B"
   }
  ],
- "mapCount": 2,
+ "mapCount": 1,
  "verified": true,
  "sources": [
   "https://github.com/pret/pokeemerald"

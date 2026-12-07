@@ -20,7 +20,7 @@
    "later": true,
    "need": "the Devon Scope (from Steven on the Route 120 bridge) to reveal the hidden Kecleon",
    "after": "route-120",
-   "stage": 40,
+   "stage": 43,
    "map": true,
    "mo": [
     0,
@@ -60,7 +60,7 @@
    "later": true,
    "need": "After you visit the Wingull in a Mossdeep City house (it carries the mail back)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,

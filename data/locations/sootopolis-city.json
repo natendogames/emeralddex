@@ -91,7 +91,7 @@
    "later": true,
    "need": "After Sky Pillar",
    "after": "sky-pillar",
-   "stage": 64,
+   "stage": 67,
    "map": true,
    "mo": [
     0,
@@ -107,7 +107,7 @@
    "later": true,
    "need": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
@@ -123,7 +123,7 @@
    "later": true,
    "need": "Rayquaza to calm Groudon and Kyogre: the houses stay locked until then",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
@@ -139,7 +139,7 @@
    "later": true,
    "need": "Rayquaza to calm Groudon and Kyogre: the houses stay locked until then",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
