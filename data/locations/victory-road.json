@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "38-40",
    "rate": "25%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 297,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "38-40",
    "rate": "25%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 41,
@@ -26,8 +26,8 @@
    "method": "grass",
    "levels": "36",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 294,
@@ -35,8 +35,8 @@
    "method": "grass",
    "levels": "40",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 296,
@@ -44,8 +44,8 @@
    "method": "grass",
    "levels": "36",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 305,
@@ -53,8 +53,8 @@
    "method": "grass",
    "levels": "40",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 293,
@@ -62,8 +62,8 @@
    "method": "grass",
    "levels": "36",
    "rate": "5%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 304,
@@ -71,8 +71,8 @@
    "method": "grass",
    "levels": "36",
    "rate": "5%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 42,
@@ -80,8 +80,8 @@
    "method": "grass",
    "levels": "38-42",
    "rate": "35%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 297,
@@ -89,8 +89,8 @@
    "method": "grass",
    "levels": "38-42",
    "rate": "35%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 305,
@@ -98,8 +98,8 @@
    "method": "grass",
    "levels": "40-42",
    "rate": "25%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 303,
@@ -107,8 +107,8 @@
    "method": "grass",
    "levels": "38",
    "rate": "5%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 75,
@@ -116,8 +116,8 @@
    "method": "rock-smash",
    "levels": "30-40",
    "rate": "70%",
-   "area": "B1F",
-   "step": 20
+   "step": 20,
+   "area": "B1F"
   },
   {
    "dex": 74,
@@ -125,8 +125,8 @@
    "method": "rock-smash",
    "levels": "30-40",
    "rate": "30%",
-   "area": "B1F",
-   "step": 20
+   "step": 20,
+   "area": "B1F"
   },
   {
    "dex": 42,
@@ -134,8 +134,8 @@
    "method": "grass",
    "levels": "40-44",
    "rate": "35%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 302,
@@ -143,8 +143,8 @@
    "method": "grass",
    "levels": "40-44",
    "rate": "35%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 305,
@@ -152,8 +152,8 @@
    "method": "grass",
    "levels": "40-44",
    "rate": "25%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 303,
@@ -161,8 +161,8 @@
    "method": "grass",
    "levels": "42-44",
    "rate": "5%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 42,
@@ -170,8 +170,8 @@
    "method": "surf",
    "levels": "25-40",
    "rate": "100%",
-   "area": "B2F",
-   "step": 4
+   "step": 4,
+   "area": "B2F"
   },
   {
    "dex": 129,
@@ -179,8 +179,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "B2F",
-   "step": 30
+   "step": 30,
+   "area": "B2F"
   },
   {
    "dex": 118,
@@ -188,8 +188,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "B2F",
-   "step": 30
+   "step": 30,
+   "area": "B2F"
   },
   {
    "dex": 129,
@@ -197,8 +197,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "B2F",
-   "step": 30
+   "step": 30,
+   "area": "B2F"
   },
   {
    "dex": 118,
@@ -206,8 +206,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "B2F",
-   "step": 30
+   "step": 30,
+   "area": "B2F"
   },
   {
    "dex": 339,
@@ -215,8 +215,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "B2F",
-   "step": 30
+   "step": 30,
+   "area": "B2F"
   },
   {
    "dex": 339,
@@ -224,8 +224,8 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
-   "area": "B2F",
-   "step": 30
+   "step": 30,
+   "area": "B2F"
   },
   {
    "dex": 340,
@@ -233,8 +233,8 @@
    "method": "super-rod",
    "levels": "30-45",
    "rate": "20%",
-   "area": "B2F",
-   "step": 30
+   "step": 30,
+   "area": "B2F"
   }
  ],
  "items": [

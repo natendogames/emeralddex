@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "14-20",
    "rate": "80%",
-   "area": "1F 1R",
-   "step": 10
+   "step": 10,
+   "area": "1F 1R"
   },
   {
    "dex": 338,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "14-18",
    "rate": "20%",
-   "area": "1F 1R",
-   "step": 10
+   "step": 10,
+   "area": "1F 1R"
   },
   {
    "dex": 41,
@@ -26,8 +26,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "90%",
-   "area": "1F 1R",
-   "step": 4
+   "step": 4,
+   "area": "1F 1R"
   },
   {
    "dex": 338,
@@ -35,8 +35,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "10%",
-   "area": "1F 1R",
-   "step": 4
+   "step": 4,
+   "area": "1F 1R"
   },
   {
    "dex": 129,
@@ -44,8 +44,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "1F 1R",
-   "step": 30
+   "step": 30,
+   "area": "1F 1R"
   },
   {
    "dex": 118,
@@ -53,8 +53,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "1F 1R",
-   "step": 30
+   "step": 30,
+   "area": "1F 1R"
   },
   {
    "dex": 129,
@@ -62,8 +62,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "1F 1R",
-   "step": 30
+   "step": 30,
+   "area": "1F 1R"
   },
   {
    "dex": 118,
@@ -71,8 +71,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "1F 1R",
-   "step": 30
+   "step": 30,
+   "area": "1F 1R"
   },
   {
    "dex": 339,
@@ -80,8 +80,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "1F 1R",
-   "step": 30
+   "step": 30,
+   "area": "1F 1R"
   },
   {
    "dex": 339,
@@ -89,8 +89,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "1F 1R",
-   "step": 30
+   "step": 30,
+   "area": "1F 1R"
   },
   {
    "dex": 42,
@@ -98,10 +98,10 @@
    "method": "grass",
    "levels": "33-40",
    "rate": "65%",
+   "step": 10,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 10
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 338,
@@ -109,10 +109,10 @@
    "method": "grass",
    "levels": "33-39",
    "rate": "35%",
+   "step": 10,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 10
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 42,
@@ -120,10 +120,10 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "90%",
+   "step": 4,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 4
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 338,
@@ -131,10 +131,10 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "10%",
+   "step": 4,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 4
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 129,
@@ -142,10 +142,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
+   "step": 30,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 118,
@@ -153,10 +153,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
+   "step": 30,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 129,
@@ -164,10 +164,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
+   "step": 30,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 118,
@@ -175,10 +175,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
+   "step": 30,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 339,
@@ -186,10 +186,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
+   "step": 30,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 339,
@@ -197,10 +197,10 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
+   "step": 30,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 340,
@@ -208,10 +208,10 @@
    "method": "super-rod",
    "levels": "30-45",
    "rate": "20%",
+   "step": 30,
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 42,
@@ -219,10 +219,10 @@
    "method": "grass",
    "levels": "33-40",
    "rate": "65%",
+   "step": 10,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 10
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 338,
@@ -230,10 +230,10 @@
    "method": "grass",
    "levels": "33-39",
    "rate": "35%",
+   "step": 10,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 10
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 42,
@@ -241,10 +241,10 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "90%",
+   "step": 4,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 4
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 338,
@@ -252,10 +252,10 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "10%",
+   "step": 4,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 4
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 129,
@@ -263,10 +263,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
+   "step": 30,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 118,
@@ -274,10 +274,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
+   "step": 30,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 129,
@@ -285,10 +285,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
+   "step": 30,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 118,
@@ -296,10 +296,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
+   "step": 30,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 339,
@@ -307,10 +307,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
+   "step": 30,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 339,
@@ -318,10 +318,10 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
+   "step": 30,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 340,
@@ -329,10 +329,10 @@
    "method": "super-rod",
    "levels": "30-45",
    "rate": "20%",
+   "step": 30,
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 42,
@@ -340,10 +340,10 @@
    "method": "grass",
    "levels": "33-40",
    "rate": "50%",
+   "step": 10,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 10
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 338,
@@ -351,10 +351,10 @@
    "method": "grass",
    "levels": "35-39",
    "rate": "25%",
+   "step": 10,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 10
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 371,
@@ -362,10 +362,10 @@
    "method": "grass",
    "levels": "25-35",
    "rate": "25%",
+   "step": 10,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 10
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 42,
@@ -373,10 +373,10 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "90%",
+   "step": 4,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 4
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 338,
@@ -384,10 +384,10 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "10%",
+   "step": 4,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 4
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 129,
@@ -395,10 +395,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
+   "step": 30,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 118,
@@ -406,10 +406,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
+   "step": 30,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 129,
@@ -417,10 +417,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
+   "step": 30,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 118,
@@ -428,10 +428,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
+   "step": 30,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 339,
@@ -439,10 +439,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
+   "step": 30,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 339,
@@ -450,10 +450,10 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
+   "step": 30,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 340,
@@ -461,10 +461,10 @@
    "method": "super-rod",
    "levels": "30-45",
    "rate": "20%",
+   "step": 30,
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall.",
-   "step": 30
+   "notes": "Needs Waterfall."
   },
   {
    "dex": 42,
@@ -472,8 +472,8 @@
    "method": "grass",
    "levels": "33-40",
    "rate": "65%",
-   "area": "Stevens Cave",
-   "step": 10
+   "step": 10,
+   "area": "Stevens Cave"
   },
   {
    "dex": 338,
@@ -481,8 +481,8 @@
    "method": "grass",
    "levels": "33-39",
    "rate": "35%",
-   "area": "Stevens Cave",
-   "step": 10
+   "step": 10,
+   "area": "Stevens Cave"
   }
  ],
  "items": [

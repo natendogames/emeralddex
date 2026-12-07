@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "100%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 353,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "100%",
-   "area": "2F",
-   "step": 10
+   "step": 10,
+   "area": "2F"
   },
   {
    "dex": 353,
@@ -26,8 +26,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "100%",
-   "area": "3F",
-   "step": 10
+   "step": 10,
+   "area": "3F"
   },
   {
    "dex": 353,
@@ -35,8 +35,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "90%",
-   "area": "4F",
-   "step": 10
+   "step": 10,
+   "area": "4F"
   },
   {
    "dex": 355,
@@ -44,8 +44,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "10%",
-   "area": "4F",
-   "step": 10
+   "step": 10,
+   "area": "4F"
   },
   {
    "dex": 353,
@@ -53,8 +53,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "90%",
-   "area": "5F",
-   "step": 10
+   "step": 10,
+   "area": "5F"
   },
   {
    "dex": 355,
@@ -62,8 +62,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "10%",
-   "area": "5F",
-   "step": 10
+   "step": 10,
+   "area": "5F"
   },
   {
    "dex": 353,
@@ -71,8 +71,8 @@
    "method": "grass",
    "levels": "22-29",
    "rate": "90%",
-   "area": "6F",
-   "step": 10
+   "step": 10,
+   "area": "6F"
   },
   {
    "dex": 355,
@@ -80,8 +80,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "10%",
-   "area": "6F",
-   "step": 10
+   "step": 10,
+   "area": "6F"
   },
   {
    "dex": 353,
@@ -89,8 +89,8 @@
    "method": "grass",
    "levels": "27-29",
    "rate": "60%",
-   "area": "Exterior",
-   "step": 10
+   "step": 10,
+   "area": "Exterior"
   },
   {
    "dex": 37,
@@ -98,8 +98,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "30%",
-   "area": "Exterior",
-   "step": 10
+   "step": 10,
+   "area": "Exterior"
   },
   {
    "dex": 278,
@@ -107,8 +107,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "10%",
-   "area": "Exterior",
-   "step": 10
+   "step": 10,
+   "area": "Exterior"
   },
   {
    "dex": 353,
@@ -116,8 +116,8 @@
    "method": "grass",
    "levels": "24-30",
    "rate": "85%",
-   "area": "Summit",
-   "step": 10
+   "step": 10,
+   "area": "Summit"
   },
   {
    "dex": 355,
@@ -125,8 +125,8 @@
    "method": "grass",
    "levels": "26-30",
    "rate": "13%",
-   "area": "Summit",
-   "step": 10
+   "step": 10,
+   "area": "Summit"
   },
   {
    "dex": 358,
@@ -134,8 +134,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "2%",
-   "area": "Summit",
-   "step": 10
+   "step": 10,
+   "area": "Summit"
   }
  ],
  "items": [

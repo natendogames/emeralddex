@@ -8,8 +8,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 41,
@@ -17,8 +17,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "35%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 42,
@@ -26,8 +26,8 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "5%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 129,
@@ -35,8 +35,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 72,
@@ -44,8 +44,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 129,
@@ -53,8 +53,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 72,
@@ -62,8 +62,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 320,
@@ -71,8 +71,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 320,
@@ -80,8 +80,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 41,
@@ -89,8 +89,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 1",
-   "step": 4
+   "step": 4,
+   "area": "Room 1"
   },
   {
    "dex": 42,
@@ -98,8 +98,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 1",
-   "step": 4
+   "step": 4,
+   "area": "Room 1"
   },
   {
    "dex": 41,
@@ -107,8 +107,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 2",
-   "step": 4
+   "step": 4,
+   "area": "Room 2"
   },
   {
    "dex": 42,
@@ -116,8 +116,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 2",
-   "step": 4
+   "step": 4,
+   "area": "Room 2"
   },
   {
    "dex": 41,
@@ -125,8 +125,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 3",
-   "step": 4
+   "step": 4,
+   "area": "Room 3"
   },
   {
    "dex": 42,
@@ -134,8 +134,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 3",
-   "step": 4
+   "step": 4,
+   "area": "Room 3"
   },
   {
    "dex": 41,
@@ -143,8 +143,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 4",
-   "step": 4
+   "step": 4,
+   "area": "Room 4"
   },
   {
    "dex": 42,
@@ -152,8 +152,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 4",
-   "step": 4
+   "step": 4,
+   "area": "Room 4"
   },
   {
    "dex": 41,
@@ -161,8 +161,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 5",
-   "step": 4
+   "step": 4,
+   "area": "Room 5"
   },
   {
    "dex": 42,
@@ -170,8 +170,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 5",
-   "step": 4
+   "step": 4,
+   "area": "Room 5"
   },
   {
    "dex": 41,
@@ -179,8 +179,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 6",
-   "step": 4
+   "step": 4,
+   "area": "Room 6"
   },
   {
    "dex": 42,
@@ -188,8 +188,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 6",
-   "step": 4
+   "step": 4,
+   "area": "Room 6"
   },
   {
    "dex": 72,
@@ -197,8 +197,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Room 6",
-   "step": 4
+   "step": 4,
+   "area": "Room 6"
   },
   {
    "dex": 41,
@@ -206,8 +206,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "35%",
-   "area": "Room 6",
-   "step": 4
+   "step": 4,
+   "area": "Room 6"
   },
   {
    "dex": 42,
@@ -215,8 +215,8 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "5%",
-   "area": "Room 6",
-   "step": 4
+   "step": 4,
+   "area": "Room 6"
   },
   {
    "dex": 129,
@@ -224,8 +224,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Room 6",
-   "step": 10
+   "step": 10,
+   "area": "Room 6"
   },
   {
    "dex": 72,
@@ -233,8 +233,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Room 6",
-   "step": 10
+   "step": 10,
+   "area": "Room 6"
   },
   {
    "dex": 129,
@@ -242,8 +242,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Room 6",
-   "step": 10
+   "step": 10,
+   "area": "Room 6"
   },
   {
    "dex": 72,
@@ -251,8 +251,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Room 6",
-   "step": 10
+   "step": 10,
+   "area": "Room 6"
   },
   {
    "dex": 320,
@@ -260,8 +260,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Room 6",
-   "step": 10
+   "step": 10,
+   "area": "Room 6"
   },
   {
    "dex": 320,
@@ -269,8 +269,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Room 6",
-   "step": 10
+   "step": 10,
+   "area": "Room 6"
   },
   {
    "dex": 41,
@@ -278,8 +278,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 7",
-   "step": 4
+   "step": 4,
+   "area": "Room 7"
   },
   {
    "dex": 42,
@@ -287,8 +287,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 7",
-   "step": 4
+   "step": 4,
+   "area": "Room 7"
   },
   {
    "dex": 72,
@@ -296,8 +296,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Room 7",
-   "step": 4
+   "step": 4,
+   "area": "Room 7"
   },
   {
    "dex": 41,
@@ -305,8 +305,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "35%",
-   "area": "Room 7",
-   "step": 4
+   "step": 4,
+   "area": "Room 7"
   },
   {
    "dex": 42,
@@ -314,8 +314,8 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "5%",
-   "area": "Room 7",
-   "step": 4
+   "step": 4,
+   "area": "Room 7"
   },
   {
    "dex": 129,
@@ -323,8 +323,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Room 7",
-   "step": 10
+   "step": 10,
+   "area": "Room 7"
   },
   {
    "dex": 72,
@@ -332,8 +332,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Room 7",
-   "step": 10
+   "step": 10,
+   "area": "Room 7"
   },
   {
    "dex": 129,
@@ -341,8 +341,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Room 7",
-   "step": 10
+   "step": 10,
+   "area": "Room 7"
   },
   {
    "dex": 72,
@@ -350,8 +350,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Room 7",
-   "step": 10
+   "step": 10,
+   "area": "Room 7"
   },
   {
    "dex": 320,
@@ -359,8 +359,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Room 7",
-   "step": 10
+   "step": 10,
+   "area": "Room 7"
   },
   {
    "dex": 320,
@@ -368,8 +368,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Room 7",
-   "step": 10
+   "step": 10,
+   "area": "Room 7"
   },
   {
    "dex": 41,
@@ -377,8 +377,8 @@
    "method": "grass",
    "levels": "28-35",
    "rate": "90%",
-   "area": "Room 8",
-   "step": 4
+   "step": 4,
+   "area": "Room 8"
   },
   {
    "dex": 42,
@@ -386,8 +386,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "10%",
-   "area": "Room 8",
-   "step": 4
+   "step": 4,
+   "area": "Room 8"
   }
  ],
  "items": [

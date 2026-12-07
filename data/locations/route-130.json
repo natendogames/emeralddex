@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "5-50",
    "rate": "100%",
-   "notes": "Mirage Island only: it appears on random days.",
-   "step": 20
+   "step": 20,
+   "notes": "Mirage Island only: it appears on random days."
   },
   {
    "dex": 72,
