@@ -8,8 +8,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 278,
@@ -17,8 +17,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "35%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 279,
@@ -26,8 +26,8 @@
    "method": "surf",
    "levels": "25-30",
    "rate": "5%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 129,
@@ -35,8 +35,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 72,
@@ -44,8 +44,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 129,
@@ -53,8 +53,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 72,
@@ -62,8 +62,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 320,
@@ -71,8 +71,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 320,
@@ -80,8 +80,8 @@
    "method": "super-rod",
    "levels": "25-45",
    "rate": "60%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 319,
@@ -89,8 +89,8 @@
    "method": "super-rod",
    "levels": "30-35",
    "rate": "40%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 366,
@@ -98,8 +98,8 @@
    "method": "dive",
    "levels": "20-35",
    "rate": "65%",
-   "area": "Underwater",
-   "step": 4
+   "step": 4,
+   "area": "Underwater"
   },
   {
    "dex": 170,
@@ -107,8 +107,8 @@
    "method": "dive",
    "levels": "20-30",
    "rate": "30%",
-   "area": "Underwater",
-   "step": 4
+   "step": 4,
+   "area": "Underwater"
   },
   {
    "dex": 369,
@@ -116,8 +116,8 @@
    "method": "dive",
    "levels": "30-35",
    "rate": "5%",
-   "area": "Underwater",
-   "step": 4
+   "step": 4,
+   "area": "Underwater"
   }
  ],
  "items": [
@@ -129,7 +129,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -145,7 +145,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -161,7 +161,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -177,7 +177,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -193,7 +193,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -209,7 +209,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -225,7 +225,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -241,7 +241,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -257,7 +257,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -273,7 +273,7 @@
    "later": true,
    "need": "Dive (HM08 from Steven in Mossdeep City, after the Mind Badge)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,

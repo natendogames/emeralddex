@@ -8,8 +8,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "100%",
-   "area": "Outside",
-   "step": 1
+   "step": 1,
+   "area": "Outside"
   },
   {
    "dex": 129,
@@ -17,8 +17,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 72,
@@ -26,8 +26,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 129,
@@ -35,8 +35,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "100%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 129,
@@ -44,8 +44,8 @@
    "method": "super-rod",
    "levels": "30-35",
    "rate": "80%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 130,
@@ -53,8 +53,8 @@
    "method": "super-rod",
    "levels": "5-45",
    "rate": "20%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   }
  ],
  "items": [],
@@ -91,7 +91,7 @@
    "later": true,
    "need": "After Sky Pillar",
    "after": "sky-pillar",
-   "stage": 64,
+   "stage": 67,
    "map": true,
    "mo": [
     0,
@@ -107,7 +107,7 @@
    "later": true,
    "need": "Rayquaza to calm Groudon and Kyogre: the Gym stays locked until then",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
@@ -123,7 +123,7 @@
    "later": true,
    "need": "Rayquaza to calm Groudon and Kyogre: the houses stay locked until then",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
@@ -139,7 +139,7 @@
    "later": true,
    "need": "Rayquaza to calm Groudon and Kyogre: the houses stay locked until then",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,

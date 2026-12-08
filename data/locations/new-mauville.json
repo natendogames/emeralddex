@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "22-26",
    "rate": "50%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 100,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "22-26",
    "rate": "50%",
-   "area": "Entrance",
-   "step": 10
+   "step": 10,
+   "area": "Entrance"
   },
   {
    "dex": 81,
@@ -26,8 +26,8 @@
    "method": "grass",
    "levels": "22-26",
    "rate": "49%",
-   "area": "Inside",
-   "step": 10
+   "step": 10,
+   "area": "Inside"
   },
   {
    "dex": 100,
@@ -35,8 +35,8 @@
    "method": "grass",
    "levels": "22-26",
    "rate": "49%",
-   "area": "Inside",
-   "step": 10
+   "step": 10,
+   "area": "Inside"
   },
   {
    "dex": 82,
@@ -44,8 +44,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "1%",
-   "area": "Inside",
-   "step": 10
+   "step": 10,
+   "area": "Inside"
   },
   {
    "dex": 101,
@@ -53,8 +53,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "1%",
-   "area": "Inside",
-   "step": 10
+   "step": 10,
+   "area": "Inside"
   },
   {
    "dex": 100,

@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "12-13",
    "rate": "30%",
-   "area": "Outside",
-   "step": 20
+   "step": 20,
+   "area": "Outside"
   },
   {
    "dex": 261,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "12",
    "rate": "20%",
-   "area": "Outside",
-   "step": 20
+   "step": 20,
+   "area": "Outside"
   },
   {
    "dex": 312,
@@ -26,8 +26,8 @@
    "method": "grass",
    "levels": "13",
    "rate": "15%",
-   "area": "Outside",
-   "step": 20
+   "step": 20,
+   "area": "Outside"
   },
   {
    "dex": 316,
@@ -35,8 +35,8 @@
    "method": "grass",
    "levels": "12-13",
    "rate": "15%",
-   "area": "Outside",
-   "step": 20
+   "step": 20,
+   "area": "Outside"
   },
   {
    "dex": 43,
@@ -44,8 +44,8 @@
    "method": "grass",
    "levels": "13",
    "rate": "10%",
-   "area": "Outside",
-   "step": 20
+   "step": 20,
+   "area": "Outside"
   },
   {
    "dex": 278,
@@ -53,8 +53,8 @@
    "method": "grass",
    "levels": "12",
    "rate": "8%",
-   "area": "Outside",
-   "step": 20
+   "step": 20,
+   "area": "Outside"
   },
   {
    "dex": 311,
@@ -62,8 +62,8 @@
    "method": "grass",
    "levels": "12-13",
    "rate": "2%",
-   "area": "Outside",
-   "step": 20
+   "step": 20,
+   "area": "Outside"
   },
   {
    "dex": 72,
@@ -71,8 +71,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 278,
@@ -80,8 +80,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "35%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 279,
@@ -89,8 +89,8 @@
    "method": "surf",
    "levels": "25-30",
    "rate": "5%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 129,
@@ -98,8 +98,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 72,
@@ -107,8 +107,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 129,
@@ -116,8 +116,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 72,
@@ -125,8 +125,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 320,
@@ -134,8 +134,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 320,
@@ -143,8 +143,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   }
  ],
  "items": [
@@ -168,7 +168,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 29.5,
+   "stage": 32.5,
    "map": true,
    "mo": [
     0,
@@ -268,7 +268,7 @@
    "later": true,
    "need": "the Dynamo Badge (the Trick Master sets this puzzle once you have it)",
    "after": "mauville-city",
-   "stage": 16.5,
+   "stage": 18.5,
    "map": true,
    "mo": [
     0,
@@ -284,7 +284,7 @@
    "later": true,
    "need": "the Dynamo Badge (the Trick Master sets this puzzle once you have it)",
    "after": "mauville-city",
-   "stage": 16.5,
+   "stage": 18.5,
    "map": true,
    "mo": [
     0,
@@ -300,7 +300,7 @@
    "later": true,
    "need": "the Heat Badge (the Trick Master sets this puzzle once you have it)",
    "after": "lavaridge-town",
-   "stage": 29.5,
+   "stage": 32.5,
    "map": true,
    "mo": [
     0,
@@ -316,7 +316,7 @@
    "later": true,
    "need": "the Heat Badge (the Trick Master sets this puzzle once you have it)",
    "after": "lavaridge-town",
-   "stage": 29.5,
+   "stage": 32.5,
    "map": true,
    "mo": [
     0,
@@ -332,7 +332,7 @@
    "later": true,
    "need": "the Balance Badge (the Trick Master sets this puzzle once you have it)",
    "after": "lavaridge-town",
-   "stage": 29.5,
+   "stage": 32.5,
    "map": true,
    "mo": [
     0,
@@ -348,7 +348,7 @@
    "later": true,
    "need": "the Mind Badge (the Trick Master sets this puzzle once you have it)",
    "after": "mossdeep-city",
-   "stage": 51.5,
+   "stage": 54.5,
    "map": true,
    "mo": [
     0,
@@ -364,7 +364,7 @@
    "later": true,
    "need": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
@@ -380,7 +380,7 @@
    "later": true,
    "need": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
